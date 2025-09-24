@@ -1,0 +1,1001 @@
+﻿CLIENTE,PRODUCTO,PRECIO,CANTIDAD,CIUDAD,VENDEDOR,FECHA,ESTADO,VALOR_VENTA,COMISION,CATEGORIA
+Toño Carreño-Barral,Audífonos,439.61,13,Manizales,Faustino Benito Marqués,2025-08-21,Pendiente,5714.93,285.75,Accesorios
+Luís Alcalde,Monitor,843.51,12,Pereira,Piedad Córdoba Calatayud,2024-11-29,Cancelado,10122.12,506.11,Tecnología
+Ruperta Solera,Teclado,4679.2,1,Barranquilla,Chucho del Conde,2025-04-01,Pendiente,4679.2,233.96,Accesorios
+Susanita Río Villalba,Laptop,4581.14,7,Cali,Loreto Alonso Mármol,2025-09-03,Cancelado,32067.98,1603.4,Tecnología
+Amor Cristina Cortina Peralta,Laptop,4548.23,6,Pereira,Cruz Pablo,2024-10-02,Cerrado,27289.38,1364.47,Tecnología
+Luna del Lluch,Mouse,648.47,18,Barranquilla,Hermenegildo Sánchez Olivera,2025-06-17,Pendiente,11672.46,583.62,Accesorios
+Trinidad Ibarra-Tejera,Laptop,1592.92,11,Cartagena,Adrián Tamarit-Madrid,2025-01-26,Pendiente,17522.12,876.11,Tecnología
+Julia Anabel Mármol Urrutia,Monitor,2587.31,2,Barranquilla,Ainara Arranz Román,2025-03-08,Pendiente,5174.62,258.73,Tecnología
+Rosa María Larrea-Larrañaga,Impresora,1661.4,7,Cartagena,Concha del Gilabert,2025-09-02,Cerrado,11629.8,581.49,Oficina
+Victor Vidal Borja,Tablet,4962.38,14,Cartagena,Azahar Verdejo Lastra,2025-06-02,Cancelado,69473.32,3473.67,Tecnología
+Feliciana Fabregat Gutierrez,Monitor,3112.42,2,Bucaramanga,Jacinta Azorin Nuñez,2025-01-13,Pendiente,6224.84,311.24,Tecnología
+Nicodemo Barceló,Teclado,3712.39,7,Cali,Maite Armengol Gutierrez,2024-11-18,Cancelado,25986.73,1299.34,Accesorios
+Virgilio Morcillo Pardo,Tablet,2908.75,7,Bucaramanga,Alma Socorro Meléndez Paniagua,2025-09-01,Cerrado,20361.25,1018.06,Tecnología
+Silvia Falcó Múgica,Mouse,4780.19,4,Manizales,Casemiro Giménez Vila,2025-08-25,Cerrado,19120.76,956.04,Accesorios
+Victor Olmo,Impresora,1012.88,5,Manizales,Teodora Salvador-Miguel,2025-07-27,Cerrado,5064.4,253.22,Oficina
+Jose Ignacio Garriga,Teclado,2382.49,1,Cartagena,Cosme Oller Ureña,2025-01-16,Pendiente,2382.49,119.12,Accesorios
+Tristán Antón-Borrás,Tablet,2495.05,16,Cali,Rita Romero,2025-03-01,Pendiente,39920.8,1996.04,Tecnología
+Marcial Collado Manrique,Teclado,520.26,6,Barranquilla,Azahar Garrido Vera,2025-06-03,Pendiente,3121.56,156.08,Accesorios
+Dulce Alcaraz-Tovar,Teclado,1113.09,15,Pereira,Amor del Alcaraz,2024-12-22,Cerrado,16696.35,834.82,Accesorios
+Custodia del Valcárcel,Mouse,1297.31,18,Cartagena,Cecilio Novoa Moles,2025-01-11,Cerrado,23351.58,1167.58,Accesorios
+José María Morera Barrio,Laptop,3836.94,6,Cali,Paulina de Alvarez,2025-08-16,Cerrado,23021.64,1151.08,Tecnología
+Iker Leal Velasco,Mouse,4311.73,5,Bucaramanga,Saturnino Aristides Madrid Cózar,2025-05-03,Cerrado,21558.65,1077.93,Accesorios
+Estrella Cantón Mulet,Mouse,1048.82,6,Bogotá,Sonia Agustí,2024-12-19,Cerrado,6292.92,314.65,Accesorios
+Juliana Castañeda,Impresora,3223.4,12,Medellín,Custodia Palacio,2025-03-10,Pendiente,38680.8,1934.04,Oficina
+Benjamín Mulet-Morales,Celular,2402.68,10,Cartagena,Miguel Barón Perales,2025-07-04,Cerrado,24026.8,1201.34,Tecnología
+Cristina de Puig,Impresora,1830.82,10,Manizales,Balduino Roma Macias,2024-12-15,Pendiente,18308.2,915.41,Oficina
+Asunción Peral Cantero,Laptop,3887.23,7,Bogotá,Anna Benavente-Malo,2025-02-10,Cancelado,27210.61,1360.53,Tecnología
+Tecla Saura,Laptop,1360.71,3,Bucaramanga,Lisandro Cueto Urrutia,2025-01-16,Cerrado,4082.13,204.11,Tecnología
+Baltasar Rebollo Vera,Laptop,3482.71,5,Cartagena,Marisol Millán-Pedro,2024-11-24,Cerrado,17413.55,870.68,Tecnología
+Valentina Sol Llobet Lara,Celular,3461.18,2,Medellín,Elías Castañeda Manjón,2024-12-16,Pendiente,6922.36,346.12,Tecnología
+Reina Barberá Bayo,Mouse,4646.22,5,Cali,Antonio Saavedra-Arranz,2025-07-14,Pendiente,23231.1,1161.56,Accesorios
+Ovidio Sáenz Arco,Teclado,3924.63,15,Bogotá,Sosimo Manzano Chaves,2025-05-04,Cancelado,58869.45,2943.47,Accesorios
+Evita Plana Oliva,Impresora,3635.53,8,Pereira,Carlos Amancio Conde Cabeza,2025-04-26,Pendiente,29084.24,1454.21,Oficina
+Victorino Raimundo Sarmiento Frías,Mouse,1595.45,11,Medellín,Jesús Alberto Rueda,2024-09-25,Pendiente,17549.95,877.5,Accesorios
+Fernanda Méndez-Calleja,Laptop,1991.76,19,Cartagena,Manu Bustamante Cabo,2025-05-28,Cerrado,37843.44,1892.17,Tecnología
+Amando del Haro,Teclado,684.62,9,Bucaramanga,Baldomero Ferrández,2025-02-21,Cancelado,6161.58,308.08,Accesorios
+Augusto Marquez,Monitor,2426.58,10,Manizales,Plinio Pascual Jurado,2025-08-15,Pendiente,24265.8,1213.29,Tecnología
+Lola Navarro Gil,Impresora,1177.2,4,Cartagena,Ani Carbonell,2024-09-30,Cerrado,4708.8,235.44,Oficina
+Manuela Fortuny Bernal,Audífonos,3199.64,18,Medellín,Alfredo Solano Bravo,2024-12-18,Cancelado,57593.52,2879.68,Accesorios
+Ezequiel Paredes Andreu,Monitor,2793.14,14,Cali,Laura Amigó-Roldan,2024-12-30,Cerrado,39103.96,1955.2,Tecnología
+Isabel Olivera,Audífonos,1700.19,11,Barranquilla,Toribio Río Valbuena,2025-08-14,Cerrado,18702.09,935.1,Accesorios
+Guiomar Falcó Terrón,Laptop,1756.83,12,Cartagena,Amalia Gomila Toledo,2024-10-13,Cerrado,21081.96,1054.1,Tecnología
+María Teresa Merche Montesinos Alberola,Mouse,3289.47,4,Cartagena,Sebastian Mínguez Arellano,2025-08-18,Pendiente,13157.88,657.89,Accesorios
+Xiomara Gallo,Teclado,738.88,13,Manizales,Coral Zapata Riba,2025-05-07,Cerrado,9605.44,480.27,Accesorios
+Paola Reig Arteaga,Tablet,4550.07,1,Barranquilla,Palmira Valbuena Mayoral,2025-09-23,Cancelado,4550.07,227.5,Tecnología
+Viviana Giménez Llamas,Audífonos,3640.38,18,Bogotá,Maximino Reina,2025-07-23,Cerrado,65526.84,3276.34,Accesorios
+Chucho Jaén Caro,Celular,4190.24,20,Cartagena,Cipriano Cantero-Carrasco,2025-01-28,Cerrado,83804.8,4190.24,Tecnología
+Vito Zurita Castilla,Laptop,4454.89,16,Cartagena,Benigno Aguiló Gras,2025-05-09,Cancelado,71278.24,3563.91,Tecnología
+Leandra Pedrero Torralba,Monitor,1609.94,9,Cali,Fátima Uribe Perez,2025-08-20,Pendiente,14489.46,724.47,Tecnología
+Rodrigo Pont Olmedo,Mouse,4263.88,15,Bogotá,Visitación de Viñas,2025-09-18,Pendiente,63958.2,3197.91,Accesorios
+Sigfrido Lobato Infante,Mouse,842.1,9,Medellín,Noé Pacheco,2025-07-24,Cancelado,7578.9,378.94,Accesorios
+Máxima Echevarría Sanmartín,Mouse,1269.53,1,Pereira,Mireia Paz Álvaro,2025-06-22,Cerrado,1269.53,63.48,Accesorios
+Carolina Chico,Mouse,1773.42,16,Cali,Desiderio Mateo,2024-09-24,Cerrado,28374.72,1418.74,Accesorios
+Lina Villaverde Reig,Mouse,742.72,17,Cartagena,Gracia Navarrete-Guerra,2025-08-26,Cerrado,12626.24,631.31,Accesorios
+Araceli Zabala García,Celular,1281.21,4,Bogotá,Tere Almeida,2025-05-06,Pendiente,5124.84,256.24,Tecnología
+Bruno Lozano Sacristán,Audífonos,1522.26,11,Medellín,María Del Carmen del Pintor,2025-07-14,Cerrado,16744.86,837.24,Accesorios
+Calista Tolosa Caparrós,Mouse,145.55,5,Cartagena,Agustina Noriega Amo,2025-03-21,Pendiente,727.75,36.39,Accesorios
+Sofía Pozuelo Diego,Audífonos,1605.29,11,Cartagena,Lola Ordóñez,2025-08-03,Cerrado,17658.19,882.91,Accesorios
+Valentina Vilalta Almansa,Mouse,1752.52,14,Bucaramanga,Remigio Édgar Abascal Alcalá,2024-12-12,Cancelado,24535.28,1226.76,Accesorios
+Paola Cañas Busquets,Laptop,3423.91,2,Manizales,Leonor Malo-Andrés,2025-06-11,Pendiente,6847.82,342.39,Tecnología
+Javiera Gomez Gras,Mouse,3461.84,11,Bogotá,Juan Pablo Ibarra,2025-02-22,Pendiente,38080.24,1904.01,Accesorios
+Maxi Miguela Miguel Frutos,Mouse,2350.03,1,Pereira,Leticia Margarita Pavón Navas,2025-04-15,Cancelado,2350.03,117.5,Accesorios
+Ricarda Encarnacion Cuevas Pol,Mouse,1635.27,16,Medellín,Jose Manuel Dominguez Gallego,2025-01-12,Cerrado,26164.32,1308.22,Accesorios
+Fabricio Ballesteros Fiol,Mouse,2978.81,19,Medellín,Pepito Tamayo Bauzà,2025-02-18,Cerrado,56597.39,2829.87,Accesorios
+Mariana del Jáuregui,Teclado,1842.1,14,Barranquilla,Herminia Lumbreras Escobar,2024-10-01,Cancelado,25789.4,1289.47,Accesorios
+Ileana Sosa Valverde,Audífonos,1282.37,13,Barranquilla,Bernabé Clemente Domingo,2024-11-16,Pendiente,16670.81,833.54,Accesorios
+Aristides Murcia Martí,Impresora,931.21,3,Barranquilla,Oriana Beltrán Tamayo,2025-01-31,Cerrado,2793.63,139.68,Oficina
+Pascuala Lledó Reina,Mouse,3680.94,5,Bucaramanga,Constanza Suarez Padilla,2024-11-16,Pendiente,18404.7,920.24,Accesorios
+Maura Gonzalez Abril,Audífonos,4311.79,3,Bucaramanga,Rosario Evaristo Blanca Cases,2024-09-27,Cerrado,12935.37,646.77,Accesorios
+Segismundo Piñeiro Tovar,Celular,3990.52,17,Cartagena,Fidela Gallego Sebastián,2025-04-29,Pendiente,67838.84,3391.94,Tecnología
+Jacinto Pastor-Cervantes,Audífonos,3402.14,13,Medellín,Esmeralda Agudo-Sarabia,2025-01-09,Pendiente,44227.82,2211.39,Accesorios
+Zaida Zamorano Aguirre,Mouse,2100.05,19,Cali,Cecilia Pizarro Armas,2025-03-29,Pendiente,39900.95,1995.05,Accesorios
+Sancho Miguel Ángel Lopez Robles,Monitor,2064.17,9,Pereira,Luciana Niño Suárez,2025-03-26,Cancelado,18577.53,928.88,Tecnología
+Clarisa Niño Donaire,Audífonos,2876.41,3,Bucaramanga,Ana Escribano Codina,2025-02-05,Cancelado,8629.23,431.46,Accesorios
+Borja Tomás Cabo,Audífonos,3547.68,8,Medellín,Alma Fuertes Madrid,2025-08-07,Pendiente,28381.44,1419.07,Accesorios
+Quique Alemán Paredes,Teclado,3619.87,17,Bucaramanga,Jenny del Mateo,2024-11-16,Cancelado,61537.79,3076.89,Accesorios
+Buenaventura Avilés Frutos,Mouse,4012.98,19,Cali,Emma Lara Bosch,2025-06-20,Cancelado,76246.62,3812.33,Accesorios
+Adán Rodríguez Castrillo,Mouse,1309.12,14,Manizales,Roque Tejedor Menendez,2025-01-11,Cerrado,18327.68,916.38,Accesorios
+Chelo Jódar Nevado,Audífonos,4421.55,20,Cartagena,Javiera Eloísa Durán Vives,2024-11-11,Cancelado,88431.0,4421.55,Accesorios
+Clara Calatayud,Mouse,2321.01,10,Bogotá,Gervasio Hernán Malo Soler,2025-09-11,Cancelado,23210.1,1160.5,Accesorios
+Merche Ribera Laguna,Monitor,4094.81,9,Bogotá,Cipriano Batlle Ordóñez,2025-06-20,Cancelado,36853.29,1842.66,Tecnología
+Amílcar del Manso,Teclado,4979.4,16,Barranquilla,Matilde Cantón Conesa,2025-01-01,Cancelado,79670.4,3983.52,Accesorios
+Primitiva Falcó-Pinilla,Teclado,3847.67,1,Bucaramanga,Asunción Quintero Aguilar,2025-06-19,Cancelado,3847.67,192.38,Accesorios
+Ileana Maestre-Bertrán,Mouse,1382.24,18,Barranquilla,Nazaret Comas-Vilar,2025-02-26,Cancelado,24880.32,1244.02,Accesorios
+Ildefonso Salamanca Villena,Teclado,3203.0,14,Cartagena,Oriana Frías Gilabert,2025-04-28,Cancelado,44842.0,2242.1,Accesorios
+Íñigo Jonatan Boix Cano,Impresora,1707.72,3,Pereira,Demetrio Fabregat Caparrós,2024-12-19,Cerrado,5123.16,256.16,Oficina
+Julio Ródenas Acuña,Impresora,3965.85,9,Cartagena,Tamara Ángel Serna,2025-05-13,Pendiente,35692.65,1784.63,Oficina
+Dafne Barba Linares,Impresora,1568.63,16,Pereira,Germán Busquets Tena,2025-09-04,Cancelado,25098.08,1254.9,Oficina
+Bernardino Folch Gálvez,Teclado,2724.54,9,Barranquilla,Leire Reyes Marqués,2025-04-26,Cerrado,24520.86,1226.04,Accesorios
+Amancio Llamas,Tablet,4130.2,11,Barranquilla,Jose Ignacio Guzman Campillo,2025-02-01,Pendiente,45432.2,2271.61,Tecnología
+Petrona Quiroga Amador,Laptop,4247.01,1,Barranquilla,Inés del Villegas,2025-09-13,Pendiente,4247.01,212.35,Tecnología
+Emilia Hernando Barrena,Laptop,3542.43,5,Manizales,Jacobo Ciriaco Cervera Fiol,2025-01-06,Pendiente,17712.15,885.61,Tecnología
+Mariana Heredia Bonilla,Laptop,3012.1,10,Barranquilla,Nazaret Batalla-Clavero,2025-06-24,Cancelado,30121.0,1506.05,Tecnología
+Aarón Luque Romero,Tablet,2909.28,18,Cali,Jose Ignacio Solana Tamayo,2025-02-13,Cerrado,52367.04,2618.35,Tecnología
+Tamara Clarisa Francisco Bilbao,Tablet,3631.08,1,Cali,Ruth Alma Cervera Mateo,2025-02-07,Cancelado,3631.08,181.55,Tecnología
+Toni Almagro Rosales,Impresora,2510.9,15,Bogotá,Vera Querol Fernandez,2025-08-05,Pendiente,37663.5,1883.18,Oficina
+Susanita Sanz Morán,Laptop,2152.77,3,Medellín,Nadia del Pelayo,2025-09-12,Cerrado,6458.31,322.92,Tecnología
+Petrona Bou Quiroga,Tablet,529.61,13,Cali,Nicolás Álamo Ballesteros,2024-12-28,Pendiente,6884.93,344.25,Tecnología
+Eusebio Fuente Carbajo,Audífonos,3654.87,13,Bucaramanga,Sandra Aragonés Valero,2025-08-05,Pendiente,47513.31,2375.67,Accesorios
+Tecla Ramírez-Hernández,Laptop,507.31,14,Pereira,Bonifacio Pereira,2025-03-16,Cerrado,7102.34,355.12,Tecnología
+Maite Barrena Sebastián,Impresora,3474.07,18,Bogotá,Consuelo Tamayo Prats,2025-01-05,Pendiente,62533.26,3126.66,Oficina
+Águeda Carpio Bernat,Laptop,871.13,19,Cali,Vinicio Cánovas Almazán,2024-11-11,Pendiente,16551.47,827.57,Tecnología
+María Fernanda Baeza Cerdán,Tablet,3673.06,16,Manizales,Amor Pérez Santos,2025-09-22,Cancelado,58768.96,2938.45,Tecnología
+Micaela Pacífica Vallés Cánovas,Monitor,3654.6,5,Barranquilla,Efraín Leandro Palma Salamanca,2025-07-10,Cerrado,18273.0,913.65,Tecnología
+Teresa Fortuny Zabala,Audífonos,3794.18,2,Cali,Olalla Beltran,2025-01-19,Pendiente,7588.36,379.42,Accesorios
+Teodoro Adalberto Peiró Echeverría,Mouse,2919.41,15,Manizales,Claudia Merino Iriarte,2025-05-23,Pendiente,43791.15,2189.56,Accesorios
+Marta Bernardita Lara Bastida,Impresora,1008.27,19,Medellín,Mohamed Miguel Ros,2024-12-12,Cancelado,19157.13,957.86,Oficina
+Gil Juliá,Audífonos,3986.53,14,Barranquilla,Pepita Mariño Sosa,2025-08-29,Cerrado,55811.42,2790.57,Accesorios
+Ale Céspedes-Merino,Audífonos,586.3,11,Bogotá,Javiera Fabra,2025-05-13,Cancelado,6449.3,322.47,Accesorios
+Galo Oliva Santamaria,Tablet,2621.68,14,Bucaramanga,Jenaro de Barranco,2025-07-01,Cancelado,36703.52,1835.18,Tecnología
+Segismundo Gomis Vicente,Audífonos,858.72,19,Manizales,Ezequiel Guardia Casares,2025-08-31,Cerrado,16315.68,815.78,Accesorios
+Yolanda Lloret-Galiano,Mouse,317.37,19,Manizales,Beatriz Miriam Castell Aparicio,2025-01-06,Pendiente,6030.03,301.5,Accesorios
+Josefa Costa-Alemany,Teclado,1569.92,15,Medellín,Glauco Ribas Vives,2024-12-09,Cancelado,23548.8,1177.44,Accesorios
+Timoteo Cano Anglada,Laptop,963.21,12,Barranquilla,Flavio Martinez Jaén,2025-05-02,Cerrado,11558.52,577.93,Tecnología
+Maristela del Llanos,Tablet,1532.74,20,Cali,Melania Sancho-Hurtado,2024-10-04,Pendiente,30654.8,1532.74,Tecnología
+Francisco Jose Casals Royo,Monitor,658.91,10,Cartagena,José Mari Sáenz Duran,2025-05-01,Pendiente,6589.1,329.46,Tecnología
+Flor del Agustí,Impresora,151.49,8,Pereira,Lupe Angulo-Cárdenas,2025-08-08,Cancelado,1211.92,60.6,Oficina
+Bernardita Rovira Benavides,Teclado,2740.78,14,Pereira,Iker de Cabezas,2025-09-18,Cerrado,38370.92,1918.55,Accesorios
+Bernardita Correa Saura,Monitor,3117.7,1,Bucaramanga,Pía Pellicer-Montesinos,2025-02-02,Cancelado,3117.7,155.88,Tecnología
+Ciríaco Mohamed Delgado Herranz,Teclado,4471.6,10,Pereira,Rafa Pancho Tormo Crespi,2025-06-21,Cerrado,44716.0,2235.8,Accesorios
+Flora López Sanabria,Audífonos,3349.83,10,Cali,Manuel Pinedo Jiménez,2024-12-03,Cerrado,33498.3,1674.92,Accesorios
+Salomón Córdoba Artigas,Impresora,2116.0,19,Cartagena,Nicanor García Fabra,2024-10-30,Pendiente,40204.0,2010.2,Oficina
+Sergio Coloma-Sandoval,Impresora,2016.22,5,Bucaramanga,Ximena Pi-Valbuena,2025-03-03,Cancelado,10081.1,504.06,Oficina
+José Mari Comas Raya,Audífonos,4872.85,6,Pereira,Victoriano Ruiz Lucena,2025-06-13,Cerrado,29237.1,1461.86,Accesorios
+Alicia Carrera,Tablet,1589.69,6,Cali,Ciro Marino Higueras Cabeza,2025-06-23,Cerrado,9538.14,476.91,Tecnología
+Brígida del Coronado,Mouse,360.36,12,Barranquilla,Loreto Guzmán Castro,2025-05-31,Pendiente,4324.32,216.22,Accesorios
+Primitivo Ferreras Parra,Monitor,4797.02,2,Cartagena,Otilia Torre Marín,2025-06-18,Cerrado,9594.04,479.7,Tecnología
+Anselmo del Mateos,Monitor,777.39,8,Bucaramanga,Tito Márquez Múgica,2025-08-31,Cerrado,6219.12,310.96,Tecnología
+Severiano Blanch Ureña,Tablet,819.24,4,Pereira,Benigna Carretero Camps,2024-10-07,Pendiente,3276.96,163.85,Tecnología
+Clarisa Ibañez Calzada,Celular,4649.34,16,Cartagena,Concha Parejo Escrivá,2025-05-31,Pendiente,74389.44,3719.47,Tecnología
+Vilma Prieto Benito,Celular,3702.84,18,Barranquilla,Loreto Valdés Pedro,2025-08-16,Pendiente,66651.12,3332.56,Tecnología
+Bernardita Oliva Gutierrez,Laptop,3455.37,6,Pereira,Leonor Martorell Cortina,2025-09-14,Pendiente,20732.22,1036.61,Tecnología
+Guadalupe Pallarès,Audífonos,3594.27,6,Manizales,Marc Rufino Arrieta Manzano,2025-08-04,Cerrado,21565.62,1078.28,Accesorios
+Tania Gomez-Casado,Teclado,4323.27,4,Bogotá,Aroa de Perelló,2025-07-20,Cerrado,17293.08,864.65,Accesorios
+Paola Nuñez,Mouse,4250.92,5,Cali,Amarilis Giner Duarte,2025-06-04,Cancelado,21254.6,1062.73,Accesorios
+Patricio Nieto-Vila,Monitor,236.23,19,Medellín,Felisa Fabregat Tejera,2025-02-18,Cancelado,4488.37,224.42,Tecnología
+Victoriano Cárdenas Santos,Laptop,836.53,1,Cali,Zacarías de Girón,2025-04-03,Pendiente,836.53,41.83,Tecnología
+Melchor Carrillo Río,Monitor,1742.71,7,Cali,Débora Cañizares Vidal,2025-01-25,Cerrado,12198.97,609.95,Tecnología
+León del Tapia,Tablet,794.21,18,Manizales,Cecilia del Peral,2025-05-26,Cancelado,14295.78,714.79,Tecnología
+Heraclio Girona Alba,Monitor,4990.47,17,Bogotá,Nuria Posada,2025-03-29,Cerrado,84837.99,4241.9,Tecnología
+Cristian Vila Cortes,Impresora,1016.5,10,Bucaramanga,Borja Bolaños Pombo,2025-04-24,Cerrado,10165.0,508.25,Oficina
+Eloy Cueto Crespo,Celular,815.25,11,Cali,Hugo Dalmau-Cánovas,2024-10-22,Cerrado,8967.75,448.39,Tecnología
+Ignacio Heraclio Sevillano Morán,Tablet,2874.79,13,Manizales,Noé Emigdio Jordá Aguirre,2025-09-14,Cerrado,37372.27,1868.61,Tecnología
+Erasmo Calatayud,Tablet,1372.69,15,Medellín,Octavio de Miguel,2025-04-07,Pendiente,20590.35,1029.52,Tecnología
+Belen Agudo Novoa,Tablet,2744.3,15,Cali,Carlos Montoya Isern,2024-10-13,Pendiente,41164.5,2058.22,Tecnología
+Manola Ferrero Bayona,Laptop,1869.78,5,Bogotá,Celia Manuelita Almeida Navarrete,2025-01-09,Cancelado,9348.9,467.44,Tecnología
+Julio César Rivero Mena,Mouse,976.13,14,Medellín,Heliodoro Perez Ros,2025-05-02,Cerrado,13665.82,683.29,Accesorios
+Raimundo de Baró,Laptop,3348.29,5,Cartagena,Valeria Roma,2025-03-15,Pendiente,16741.45,837.07,Tecnología
+Adoración Roldán Iniesta,Mouse,3076.1,3,Manizales,Bonifacio Bou Corbacho,2025-07-03,Cancelado,9228.3,461.41,Accesorios
+Carla Saavedra Menéndez,Impresora,4463.85,13,Bucaramanga,María Del Carmen Espejo Galán,2025-06-03,Cerrado,58030.05,2901.5,Oficina
+Telmo Hierro Martin,Celular,3507.96,15,Pereira,Porfirio Alfonso Delgado Morata,2025-06-06,Cerrado,52619.4,2630.97,Tecnología
+Abril Sarabia Mendoza,Laptop,2582.85,1,Bogotá,Jesusa Revilla Hernandez,2025-01-27,Pendiente,2582.85,129.14,Tecnología
+Obdulia Valentín Aparicio,Mouse,3144.59,15,Bogotá,Armando Villalonga Sevillano,2025-06-20,Cerrado,47168.85,2358.44,Accesorios
+Samu Montalbán Izquierdo,Impresora,1691.83,9,Bucaramanga,Dimas Moya Andres,2025-06-23,Cancelado,15226.47,761.32,Oficina
+Odalis Cabrero Nogueira,Tablet,2783.02,13,Cali,Sergio Marquez Marcos,2025-07-01,Cancelado,36179.26,1808.96,Tecnología
+Ángela Maricela Galvez Aragón,Mouse,4912.27,8,Cartagena,Ignacia Macias Albero,2025-08-06,Cancelado,39298.16,1964.91,Accesorios
+Isaura Rueda Frías,Celular,582.45,7,Cali,Aránzazu Cárdenas Arranz,2025-02-21,Cerrado,4077.15,203.86,Tecnología
+Adora Miró Galvez,Tablet,1490.94,4,Pereira,Mayte Bárcena Coronado,2024-11-08,Pendiente,5963.76,298.19,Tecnología
+Ángela Sala,Celular,1739.8,15,Medellín,Amelia Riera Corral,2025-05-14,Cancelado,26097.0,1304.85,Tecnología
+Maricela Benavides Peña,Laptop,1356.65,4,Cartagena,Ligia Rivera-Montenegro,2025-06-02,Cancelado,5426.6,271.33,Tecnología
+Espiridión Zacarías Duran Arias,Audífonos,4896.85,11,Cali,Almudena Parejo Chamorro,2025-02-16,Pendiente,53865.35,2693.27,Accesorios
+Ricardo Pelayo-Palomar,Celular,3732.01,19,Cali,Ascensión Pombo Iniesta,2025-07-21,Pendiente,70908.19,3545.41,Tecnología
+Angelita Huguet Ortega,Mouse,3963.41,15,Bogotá,Febe Talavera,2025-05-07,Cancelado,59451.15,2972.56,Accesorios
+Silvio Cáceres Arregui,Impresora,389.45,19,Manizales,Ciríaco Borrego Bernal,2025-05-16,Cancelado,7399.55,369.98,Oficina
+Édgar Peral Moraleda,Mouse,1139.15,9,Barranquilla,Camilo Diego Calzada,2025-03-12,Cancelado,10252.35,512.62,Accesorios
+Toni Suárez,Mouse,4380.37,1,Bucaramanga,Susanita Naranjo Miranda,2025-04-26,Cerrado,4380.37,219.02,Accesorios
+Patricio Asensio Conesa,Monitor,1233.4,6,Medellín,Desiderio Gabaldón,2025-05-02,Cancelado,7400.4,370.02,Tecnología
+Jordán Anaya,Audífonos,3027.26,6,Pereira,Eutimio Almazán Pallarès,2024-12-15,Pendiente,18163.56,908.18,Accesorios
+Cesar Reig Mendizábal,Celular,2144.67,7,Barranquilla,Anunciación Olivé Sainz,2025-06-03,Cancelado,15012.69,750.63,Tecnología
+Víctor Cantón Balaguer,Teclado,4973.93,8,Cali,Rosa María Sedano Coll,2025-02-14,Pendiente,39791.44,1989.57,Accesorios
+Wálter del Farré,Laptop,3723.02,20,Barranquilla,Lalo Navarro Tovar,2024-12-15,Cerrado,74460.4,3723.02,Tecnología
+Victoria Ferrer,Monitor,4707.09,18,Medellín,Ale Almeida Noriega,2024-10-09,Cancelado,84727.62,4236.38,Tecnología
+José Pino Castell,Laptop,850.29,19,Bogotá,Etelvina Gallego Bernat,2025-06-05,Pendiente,16155.51,807.78,Tecnología
+Poncio Ortega Nieto,Tablet,3714.25,3,Medellín,León Peiró,2025-05-15,Pendiente,11142.75,557.14,Tecnología
+Sandra Barroso Caparrós,Audífonos,3408.36,17,Manizales,Maura Olmedo Catalá,2025-04-25,Cancelado,57942.12,2897.11,Accesorios
+Haroldo del Egea,Laptop,4919.93,18,Barranquilla,Seve Novoa Lillo,2025-03-10,Cerrado,88558.74,4427.94,Tecnología
+Jordi de Aragonés,Impresora,3732.09,18,Cartagena,Edu Barberá Agustí,2025-03-07,Pendiente,67177.62,3358.88,Oficina
+Isaura Marti,Impresora,2631.74,13,Medellín,Dolores Molins Alcolea,2025-01-01,Cerrado,34212.62,1710.63,Oficina
+Guiomar Cabrero Calderon,Celular,671.09,16,Manizales,Visitación Mateos Barrera,2025-04-12,Cancelado,10737.44,536.87,Tecnología
+Vidal del Martinez,Monitor,4207.39,6,Pereira,Montserrat Gascón Quiroga,2024-12-12,Cancelado,25244.34,1262.22,Tecnología
+Rodolfo Ponce Grau,Mouse,780.73,7,Pereira,Carmelita Nuñez Vara,2025-08-11,Pendiente,5465.11,273.26,Accesorios
+Encarnita Mora Malo,Laptop,1031.6,5,Bucaramanga,Adrián de Marquez,2025-07-11,Cancelado,5158.0,257.9,Tecnología
+Silvio Pelayo Pulido Tenorio,Tablet,1781.47,16,Bogotá,Arturo Segura Cordero,2025-01-18,Pendiente,28503.52,1425.18,Tecnología
+Alejandra Mayte Portero Barreda,Audífonos,3186.35,5,Bogotá,Nélida Cárdenas Coronado,2024-11-09,Cancelado,15931.75,796.59,Accesorios
+Purificación de Calatayud,Mouse,2267.95,1,Barranquilla,Paloma Múñiz,2024-12-21,Cancelado,2267.95,113.4,Accesorios
+Javiera Aguado Cañas,Laptop,2025.58,8,Pereira,Alcides Pomares Miralles,2025-01-26,Cancelado,16204.64,810.23,Tecnología
+Valeria Eva María Diéguez Luna,Impresora,1328.71,10,Cartagena,Manola Ascensión Alberdi Álamo,2025-03-17,Cancelado,13287.1,664.36,Oficina
+Lisandro Arjona Vera,Audífonos,1593.55,19,Bucaramanga,Fermín Quirós Gual,2024-11-16,Pendiente,30277.45,1513.87,Accesorios
+Evelia Lumbreras Milla,Mouse,1024.98,10,Barranquilla,Ovidio Fabra-Zorrilla,2025-09-11,Pendiente,10249.8,512.49,Accesorios
+José Ángel Marcos Mayo,Impresora,4700.91,9,Manizales,Odalys Varela-Sanmiguel,2025-03-17,Cancelado,42308.19,2115.41,Oficina
+Baldomero Pol Expósito,Celular,4755.3,19,Bucaramanga,Buenaventura Rios Frías,2025-05-07,Pendiente,90350.7,4517.53,Tecnología
+Narcisa Cortés Viana,Teclado,1685.36,11,Cartagena,María Dolores Palacio Rius,2024-10-22,Cerrado,18538.96,926.95,Accesorios
+Raimundo Borja Niño,Celular,4972.35,15,Barranquilla,Raquel Juliá,2024-09-24,Cancelado,74585.25,3729.26,Tecnología
+Azahara de Olmedo,Impresora,2335.55,15,Medellín,Jose Ramón Gámez Fonseca,2025-02-21,Cerrado,35033.25,1751.66,Oficina
+Adriana Mariño,Celular,1391.39,15,Manizales,José Mari Costa Cabello,2025-05-11,Pendiente,20870.85,1043.54,Tecnología
+Leandra Concha Duran Llano,Teclado,417.85,19,Cartagena,Ruth Rios Alcalá,2025-01-06,Cancelado,7939.15,396.96,Accesorios
+Federico Rosales Vilaplana,Celular,3086.62,17,Bogotá,Carmelo Vigil Río,2025-01-16,Pendiente,52472.54,2623.63,Tecnología
+Máximo Zurita Anaya,Audífonos,476.54,2,Pereira,Sancho Rubén Martinez Castañeda,2024-11-29,Cancelado,953.08,47.65,Accesorios
+Olga Valencia Abascal,Monitor,2217.46,3,Medellín,Marisol Fortuny,2024-10-30,Cerrado,6652.38,332.62,Tecnología
+Julio César Sánchez Palomar,Tablet,4055.6,13,Barranquilla,Natividad Berenguer Cuadrado,2025-02-03,Cerrado,52722.8,2636.14,Tecnología
+Paloma Lladó Antúnez,Audífonos,1714.31,1,Bogotá,Agustín Manzano,2025-03-30,Cancelado,1714.31,85.72,Accesorios
+Fanny Palomo,Audífonos,497.08,13,Cali,Josep León Simó,2025-04-04,Cancelado,6462.04,323.1,Accesorios
+Hermenegildo Gabaldón Fuster,Teclado,397.49,3,Cali,Evangelina Gordillo Blázquez,2025-05-09,Cerrado,1192.47,59.62,Accesorios
+Áurea Vazquez-Redondo,Audífonos,4598.2,15,Bogotá,Félix Sergio Serra Fajardo,2025-09-06,Cerrado,68973.0,3448.65,Accesorios
+Belén Palacios Escrivá,Teclado,1109.48,19,Pereira,Adrián Dani Salvador Priego,2025-03-23,Pendiente,21080.12,1054.01,Accesorios
+Aitana Jara Camacho,Mouse,4686.03,2,Cartagena,Amador Porras Fuertes,2024-12-20,Cancelado,9372.06,468.6,Accesorios
+Loida Soria-Valcárcel,Celular,4069.27,14,Barranquilla,María Belén Barriga Aguilera,2025-01-30,Cerrado,56969.78,2848.49,Tecnología
+Jesusa Isern Mínguez,Monitor,4686.6,9,Medellín,Adoración del Flor,2025-05-19,Cerrado,42179.4,2108.97,Tecnología
+Lope Serra Villar,Mouse,1522.92,20,Cali,Luís Garcés,2025-06-15,Pendiente,30458.4,1522.92,Accesorios
+Josué Mayol Amigó,Celular,4894.34,9,Manizales,Francisco Javier Bru Ribera,2024-11-21,Pendiente,44049.06,2202.45,Tecnología
+Gabriela Tomás Alvarez,Tablet,751.33,19,Cali,Ciriaco Larrañaga,2025-02-12,Pendiente,14275.27,713.76,Tecnología
+Calista Buendía Andrade,Laptop,271.29,8,Medellín,Natanael Ramírez Rebollo,2024-10-19,Pendiente,2170.32,108.52,Tecnología
+Rosendo Huerta Rojas,Tablet,2024.4,14,Barranquilla,Gilberto Andrés-Salvador,2025-04-21,Cerrado,28341.6,1417.08,Tecnología
+Vidal Mariño Villena,Tablet,4751.63,15,Cali,Belén Correa Rios,2025-01-27,Cerrado,71274.45,3563.72,Tecnología
+Gustavo Talavera Valderrama,Impresora,290.76,13,Manizales,Adelia Santiago Higueras,2025-04-19,Cancelado,3779.88,188.99,Oficina
+Sebastian Ripoll,Teclado,4384.15,8,Barranquilla,Alicia Llano Cantón,2025-01-10,Cancelado,35073.2,1753.66,Accesorios
+Lidia Guzman Niño,Laptop,4975.01,12,Barranquilla,Juliana Pina Gracia,2025-07-05,Cerrado,59700.12,2985.01,Tecnología
+Lorenzo de Martí,Monitor,1005.29,12,Cartagena,Bruno Cabello Quintana,2025-01-18,Cerrado,12063.48,603.17,Tecnología
+Judith Morell Jover,Monitor,455.45,1,Pereira,Sara Figuerola,2025-04-23,Cerrado,455.45,22.77,Tecnología
+Edu Aguilar Montero,Tablet,1338.46,9,Bucaramanga,Elisa Lucila Lucena Montero,2025-02-07,Cerrado,12046.14,602.31,Tecnología
+Paca Cadenas,Mouse,3319.14,11,Cartagena,Bernardino Barreda Calzada,2024-09-25,Cancelado,36510.54,1825.53,Accesorios
+Dorita Paulina Alcalá Ayllón,Tablet,2418.97,6,Barranquilla,Leonel Amor Riba,2024-10-22,Cancelado,14513.82,725.69,Tecnología
+Aníbal Azorin Roda,Mouse,3051.48,20,Cartagena,Jordana de Crespi,2024-10-12,Cerrado,61029.6,3051.48,Accesorios
+Marco Folch Grau,Monitor,3323.83,15,Bucaramanga,Mario Capdevila Diéguez,2024-12-25,Cancelado,49857.45,2492.87,Tecnología
+Marisela Mariño Jover,Monitor,2146.95,3,Cartagena,Margarita Estevez Ángel,2025-05-24,Pendiente,6440.85,322.04,Tecnología
+Perla de Otero,Audífonos,1233.0,1,Cartagena,Luis Miguel Suárez Llorente,2025-04-01,Cerrado,1233.0,61.65,Accesorios
+Dominga Olivé,Audífonos,1301.32,17,Bucaramanga,Mariana Arnaiz Arregui,2025-08-10,Cancelado,22122.44,1106.12,Accesorios
+Rodrigo Feijoo Duarte,Impresora,2619.01,10,Cali,Albano Gutierrez-Alemany,2025-06-22,Pendiente,26190.1,1309.51,Oficina
+Maxi Lozano-Aranda,Laptop,3290.59,12,Bucaramanga,Emperatriz Coloma Fernandez,2025-08-29,Cerrado,39487.08,1974.35,Tecnología
+Verónica Frutos Manjón,Monitor,4626.26,6,Bucaramanga,Feliciano Caparrós Carnero,2025-09-07,Cancelado,27757.56,1387.88,Tecnología
+Gisela Verdú Casado,Tablet,2611.33,17,Barranquilla,Bibiana Lago Jurado,2024-12-23,Cancelado,44392.61,2219.63,Tecnología
+Amor Zaragoza,Laptop,3964.37,6,Bogotá,Prudencio Uribe-Beltran,2025-03-04,Cancelado,23786.22,1189.31,Tecnología
+Alejandro Ferrera-Neira,Monitor,3426.75,15,Manizales,Tadeo Fito Quintanilla Tejero,2025-07-07,Cancelado,51401.25,2570.06,Tecnología
+Cruz Reynaldo Clemente Torrens,Audífonos,1987.85,11,Bogotá,Saturnina Cerdán Baeza,2025-05-16,Cerrado,21866.35,1093.32,Accesorios
+Teodora Casanovas Bueno,Impresora,186.39,19,Bogotá,Fortunato Lara,2025-01-16,Cerrado,3541.41,177.07,Oficina
+Adelina Palmer Carpio,Tablet,4332.0,1,Manizales,Jeremías de Palmer,2025-03-03,Pendiente,4332.0,216.6,Tecnología
+Loreto Espinosa Laguna,Mouse,3853.03,7,Medellín,Eduardo Cornejo Cortés,2024-12-23,Pendiente,26971.21,1348.56,Accesorios
+Toño Marino Posada Cózar,Teclado,1988.05,8,Bogotá,Juan Manuel Quesada Guitart,2025-03-11,Cancelado,15904.4,795.22,Accesorios
+Isa Carbonell Heras,Impresora,690.15,14,Bogotá,Samu Carvajal Galindo,2025-07-16,Pendiente,9662.1,483.11,Oficina
+José Ángel Gálvez-Francisco,Impresora,4057.85,6,Medellín,Adela Salcedo Ojeda,2024-12-12,Pendiente,24347.1,1217.36,Oficina
+Juana Nidia Vallejo Villanueva,Teclado,499.49,14,Medellín,Mariana Alcaraz-Oliver,2025-04-13,Pendiente,6992.86,349.64,Accesorios
+Heliodoro Velázquez-Bueno,Tablet,1326.36,17,Cartagena,Palmira Agustina Alegria Fabra,2024-10-03,Cerrado,22548.12,1127.41,Tecnología
+Piedad Luna Jordá Morante,Teclado,2692.31,11,Medellín,Odalys de Pardo,2025-08-08,Cancelado,29615.41,1480.77,Accesorios
+Úrsula Bermúdez Anguita,Impresora,2309.06,16,Bucaramanga,Fortunato Cerdá Mir,2024-12-24,Pendiente,36944.96,1847.25,Oficina
+Leonor Olivé,Teclado,3234.58,18,Cali,Conrado del Llano,2025-05-28,Cerrado,58222.44,2911.12,Accesorios
+Ildefonso Blanco Milla,Monitor,4251.96,17,Cartagena,Felix Salcedo Vázquez,2025-05-11,Cancelado,72283.32,3614.17,Tecnología
+Samu Colom Raya,Impresora,2006.33,14,Bucaramanga,Belén de Torre,2025-07-07,Cancelado,28088.62,1404.43,Oficina
+Sebastián Company,Mouse,3702.2,15,Bogotá,María Belén Piña Osuna,2025-06-10,Cancelado,55533.0,2776.65,Accesorios
+María Teresa Palacio-Morera,Mouse,815.29,18,Manizales,Rosenda Gargallo Reyes,2025-08-30,Pendiente,14675.22,733.76,Accesorios
+Fabián Canales-Gomez,Monitor,3639.17,5,Medellín,Emelina Giner,2025-08-18,Pendiente,18195.85,909.79,Tecnología
+Macarena Márquez Casares,Monitor,3924.22,13,Cartagena,Nazaret Ferrera-Llanos,2025-04-05,Cancelado,51014.86,2550.74,Tecnología
+Domitila Cañete-Moraleda,Teclado,4532.15,8,Bogotá,Amor Lobo Cardona,2025-01-31,Pendiente,36257.2,1812.86,Accesorios
+Celestino Gomez Iriarte,Audífonos,988.36,10,Medellín,Rodolfo Canals Revilla,2025-05-02,Pendiente,9883.6,494.18,Accesorios
+Luis Borja-Herrero,Laptop,2136.61,2,Bucaramanga,Artemio Vilar Nuñez,2025-05-03,Cancelado,4273.22,213.66,Tecnología
+Maxi Ramis Macias,Mouse,1356.05,4,Bucaramanga,Juan Francisco Gallardo Lladó,2024-10-06,Pendiente,5424.2,271.21,Accesorios
+Consuela de Teruel,Mouse,2846.96,2,Bucaramanga,Arcelia Torralba Otero,2025-06-23,Cancelado,5693.92,284.7,Accesorios
+Nicolás Roldan Linares,Monitor,956.42,12,Bucaramanga,Juan Manuel Anacleto Castro Sáez,2025-07-29,Pendiente,11477.04,573.85,Tecnología
+Salud Ureña,Teclado,3856.46,14,Medellín,Yésica Soto Escudero,2024-12-05,Pendiente,53990.44,2699.52,Accesorios
+Santos Pancho Guardia Menendez,Impresora,983.21,16,Medellín,Sofía Arco Narváez,2024-11-14,Cancelado,15731.36,786.57,Oficina
+Bonifacio Millán,Laptop,3007.65,1,Bogotá,Samuel del Catalá,2025-04-21,Cancelado,3007.65,150.38,Tecnología
+Abel Gaya Tapia,Tablet,4261.4,9,Pereira,Goyo Higueras,2025-09-08,Pendiente,38352.6,1917.63,Tecnología
+María Belén Candela Oliva Ramírez,Tablet,794.09,6,Medellín,Herminio Lloret Palomino,2025-01-18,Cerrado,4764.54,238.23,Tecnología
+Gabino Palma Quintanilla,Tablet,2988.81,12,Cartagena,Felicidad Marí Román,2025-05-08,Cerrado,35865.72,1793.29,Tecnología
+Josefa Calatayud,Audífonos,2069.8,10,Barranquilla,Bárbara Frías Alcántara,2025-09-23,Cancelado,20698.0,1034.9,Accesorios
+Lupe Mayol,Monitor,2938.15,20,Barranquilla,Flavio de Lago,2025-05-13,Pendiente,58763.0,2938.15,Tecnología
+Viviana Pera Calatayud,Monitor,2562.87,8,Cali,Nicolasa Cabezas,2025-07-17,Pendiente,20502.96,1025.15,Tecnología
+Mónica Enríquez Antón,Celular,2836.74,19,Pereira,Soledad del Padilla,2024-12-13,Cerrado,53898.06,2694.9,Tecnología
+Manuela Lopez Benitez,Impresora,4011.79,9,Barranquilla,José Aroca Clavero,2025-08-20,Cerrado,36106.11,1805.31,Oficina
+Tito Criado,Impresora,4423.9,12,Bucaramanga,Alexandra Múñiz Fernández,2025-08-19,Cancelado,53086.8,2654.34,Oficina
+Nieves Pintor-Chico,Tablet,3891.84,7,Pereira,Alba Linares Ballester,2025-08-25,Cancelado,27242.88,1362.14,Tecnología
+Victoriano Miranda Marti,Celular,1853.16,15,Medellín,Inmaculada Soria Pereira,2024-12-14,Cerrado,27797.4,1389.87,Tecnología
+Nazaret Coello Durán,Laptop,4604.64,14,Bucaramanga,Ildefonso Morcillo Llobet,2025-02-08,Cerrado,64464.96,3223.25,Tecnología
+Jeremías Sosimo Corominas Arnau,Teclado,357.0,20,Bogotá,Lilia Mosquera Chico,2025-06-25,Pendiente,7140.0,357.0,Accesorios
+Rafaela del Morcillo,Tablet,1610.1,11,Bucaramanga,Eligio Gabriel Sosa Reig,2024-12-13,Cerrado,17711.1,885.55,Tecnología
+Régulo Arco Barrena,Audífonos,2400.8,18,Manizales,Abigaíl Madrigal Jara,2025-04-30,Pendiente,43214.4,2160.72,Accesorios
+Benita Bautista Vicente,Laptop,3717.98,17,Cartagena,Gilberto Gómez,2025-09-18,Pendiente,63205.66,3160.28,Tecnología
+Arturo Sanz Mariño,Mouse,1672.81,11,Cartagena,Leyre Valderrama Galiano,2025-06-18,Cerrado,18400.91,920.05,Accesorios
+Paco Cámara Pazos,Teclado,1352.6,12,Pereira,Alex Isaac Mayo Cal,2025-05-08,Pendiente,16231.2,811.56,Accesorios
+Alonso Mercader Lledó,Celular,3575.38,19,Barranquilla,Erasmo Inocencio Simó Roca,2025-04-25,Pendiente,67932.22,3396.61,Tecnología
+Aura Peña-Sarabia,Celular,536.8,7,Cartagena,Benjamín Aitor Gabaldón Cañellas,2025-05-15,Pendiente,3757.6,187.88,Tecnología
+Teodoro Solera Roma,Audífonos,1926.56,10,Bucaramanga,Clara Lucas Agullo,2025-09-07,Cancelado,19265.6,963.28,Accesorios
+Yéssica Cases,Impresora,2490.03,19,Bucaramanga,Adán Madrid Arranz,2025-07-18,Cerrado,47310.57,2365.53,Oficina
+Micaela Tur Serra,Mouse,3399.71,10,Medellín,Agapito Aller Alegre,2025-02-26,Cancelado,33997.1,1699.86,Accesorios
+Macaria Gil Milla,Impresora,375.95,7,Pereira,Maximino Lasa Gallego,2025-01-29,Cerrado,2631.65,131.58,Oficina
+Horacio del Jordán,Laptop,928.21,16,Bogotá,Mirta Moles Elías,2024-11-30,Cerrado,14851.36,742.57,Tecnología
+Marcia Perales,Impresora,3154.16,4,Bucaramanga,Elba Yolanda Pino Urrutia,2024-11-12,Cancelado,12616.64,630.83,Oficina
+Hermenegildo del Mas,Teclado,849.48,16,Cartagena,Gil Farré,2024-10-04,Pendiente,13591.68,679.58,Accesorios
+Remedios Castañeda,Celular,3887.91,13,Pereira,Coral Jordán Ayllón,2024-10-09,Pendiente,50542.83,2527.14,Tecnología
+Lucio Aparicio-Oller,Monitor,3101.6,15,Bogotá,Jose Carlos Godoy Martí,2025-03-04,Cerrado,46524.0,2326.2,Tecnología
+Jovita de Cuervo,Teclado,2892.97,12,Manizales,Felisa Jerez Gibert,2025-06-04,Pendiente,34715.64,1735.78,Accesorios
+Héctor Carbó-Sureda,Laptop,2354.41,16,Cartagena,Alejandra Gomila Cases,2025-01-15,Pendiente,37670.56,1883.53,Tecnología
+Amílcar Jover-Losa,Mouse,110.94,12,Bucaramanga,Pancho Cárdenas Hervás,2025-07-03,Cerrado,1331.28,66.56,Accesorios
+Concepción de Alvarado,Laptop,3700.54,2,Bogotá,Purificación Mena Bonilla,2025-06-18,Cancelado,7401.08,370.05,Tecnología
+Adalberto Bonifacio Agullo Ricart,Impresora,1220.45,9,Barranquilla,Bárbara Andrade Rueda,2025-02-22,Cancelado,10984.05,549.2,Oficina
+Amor Luz Lucas,Audífonos,3679.12,8,Barranquilla,Morena Ribas Cueto,2025-09-13,Cancelado,29432.96,1471.65,Accesorios
+Olivia Gárate-Baena,Celular,1238.18,5,Manizales,Vasco Sola Alvarez,2025-08-16,Cerrado,6190.9,309.55,Tecnología
+Adelina Arribas Benet,Teclado,2991.12,14,Cali,María Dolores Rosa Velázquez,2024-10-01,Pendiente,41875.68,2093.78,Accesorios
+Ovidio Pinedo Gomez,Monitor,3281.81,1,Manizales,Íngrid Serrano Becerra,2025-07-09,Cancelado,3281.81,164.09,Tecnología
+Esperanza de Sevillano,Audífonos,3865.53,8,Cartagena,Renato Cortina,2024-12-06,Pendiente,30924.24,1546.21,Accesorios
+Marcelino Segura-Galvez,Monitor,868.25,10,Cartagena,Segismundo Caro Vazquez,2024-12-07,Cancelado,8682.5,434.12,Tecnología
+Merche Guzmán Dueñas,Laptop,4010.28,1,Cali,Luciana Jiménez-Giralt,2025-05-17,Cancelado,4010.28,200.51,Tecnología
+Natividad Nuria Goicoechea Asensio,Impresora,1123.69,9,Manizales,Rufino Río Coello,2025-09-15,Cerrado,10113.21,505.66,Oficina
+Balduino Alfonso Vilaplana,Impresora,4343.49,15,Barranquilla,Valentina Coronado Ortiz,2025-05-28,Cerrado,65152.35,3257.62,Oficina
+Nicolasa Somoza Alemany,Audífonos,1213.83,20,Pereira,Calixto Caballero Cruz,2025-02-26,Cancelado,24276.6,1213.83,Accesorios
+Cayetana Leticia Llobet Sanabria,Tablet,4215.3,10,Pereira,Primitivo Ribes Pino,2025-01-07,Pendiente,42153.0,2107.65,Tecnología
+Francisco Torrent Barranco,Laptop,3747.52,7,Barranquilla,Valero de Pinilla,2025-05-14,Pendiente,26232.64,1311.63,Tecnología
+Jacobo del Peral,Celular,3232.38,13,Cartagena,Primitiva de Buendía,2025-07-08,Pendiente,42020.94,2101.05,Tecnología
+Teodosio Mendoza-Larrea,Mouse,4768.51,16,Barranquilla,Liliana Cañellas Castellanos,2025-07-31,Cancelado,76296.16,3814.81,Accesorios
+Severiano Perez Alfaro,Celular,4050.13,9,Manizales,Olalla Débora Zamora Dominguez,2025-09-17,Pendiente,36451.17,1822.56,Tecnología
+Severiano Carreras-Alberola,Laptop,2523.13,7,Bucaramanga,Geraldo Cantero Abella,2025-05-12,Cancelado,17661.91,883.1,Tecnología
+Eloy del Jaume,Impresora,1421.48,8,Cartagena,José Antonio Mas,2024-09-29,Cancelado,11371.84,568.59,Oficina
+Tito Muro Ureña,Tablet,3204.62,8,Bogotá,Cruz del Fiol,2024-10-29,Cancelado,25636.96,1281.85,Tecnología
+Regina José Toledo Romeu,Celular,1265.25,7,Cartagena,Carmen Arenas-Calderon,2025-05-05,Cancelado,8856.75,442.84,Tecnología
+Andrés Gallart,Impresora,2753.61,6,Pereira,Leocadio Haro Rodrigo,2025-01-05,Pendiente,16521.66,826.08,Oficina
+Florentina Santana Doménech,Celular,4672.76,19,Barranquilla,Aitana Osuna Cadenas,2025-03-24,Pendiente,88782.44,4439.12,Tecnología
+Manuela de Varela,Tablet,2649.08,13,Bucaramanga,Abel Pino Carretero,2024-10-19,Cancelado,34438.04,1721.9,Tecnología
+Renato Fuertes Palomo,Monitor,3149.64,13,Bucaramanga,Gerónimo Cañellas Palomar,2025-01-16,Pendiente,40945.32,2047.27,Tecnología
+Cayetano Amat Andres,Celular,3277.67,12,Cartagena,Joaquina Noguera Arribas,2025-01-22,Pendiente,39332.04,1966.6,Tecnología
+Encarnita Azahar Iñiguez Pallarès,Impresora,900.47,14,Barranquilla,Viviana Almagro Alsina,2025-06-03,Cerrado,12606.58,630.33,Oficina
+Marcial Mur-Molina,Audífonos,3614.64,10,Cali,Julia Luciana Mata López,2025-09-01,Cancelado,36146.4,1807.32,Accesorios
+Juan José del Carnero,Audífonos,973.65,5,Cali,África de Alemany,2025-02-24,Cerrado,4868.25,243.41,Accesorios
+Fabio Dueñas Soria,Mouse,1168.87,12,Pereira,Nicolás Reig Pont,2024-10-24,Cancelado,14026.44,701.32,Accesorios
+Cristina Dolores Peral Barceló,Mouse,1339.32,8,Barranquilla,Olalla Carlos Mariño,2025-04-26,Cerrado,10714.56,535.73,Accesorios
+Eva María Remedios Batlle Carro,Impresora,1247.47,4,Manizales,Jose Francisco Portillo Correa,2024-12-24,Cerrado,4989.88,249.49,Oficina
+Paola Arnau-Mena,Teclado,1200.65,1,Bogotá,Apolonia Navas-Barrios,2025-08-11,Cancelado,1200.65,60.03,Accesorios
+Jimena Zapata Mendizábal,Teclado,576.6,14,Cartagena,Haydée Ripoll Vives,2025-03-08,Cerrado,8072.4,403.62,Accesorios
+Bernardino Benet Conde,Monitor,727.1,15,Medellín,Román del Castellanos,2025-04-27,Pendiente,10906.5,545.33,Tecnología
+Alexandra Chaparro Zorrilla,Monitor,3320.4,9,Barranquilla,Ainoa Fuentes Guardia,2025-08-04,Cancelado,29883.6,1494.18,Tecnología
+Macarena Morillo Luís,Tablet,658.57,15,Bucaramanga,Berto Ferreras,2024-12-22,Pendiente,9878.55,493.93,Tecnología
+Cruz Molins Orozco,Monitor,2686.32,12,Medellín,Cristian Larrañaga Ferrán,2024-11-18,Cerrado,32235.84,1611.79,Tecnología
+Elba Valls Marín,Teclado,1592.47,17,Bucaramanga,Custodia Olmedo Revilla,2025-07-20,Pendiente,27071.99,1353.6,Accesorios
+Guillermo Inocencio Garzón Saldaña,Laptop,1196.77,18,Cartagena,Cipriano Mariño Perez,2025-08-11,Pendiente,21541.86,1077.09,Tecnología
+Bernardo Plácido Noguera Oller,Impresora,1066.24,16,Cartagena,Marcio Sacristán Moreno,2024-12-26,Cerrado,17059.84,852.99,Oficina
+Mariana Julián Navarrete,Laptop,4822.44,1,Barranquilla,Guiomar Huerta Benitez,2024-10-23,Cerrado,4822.44,241.12,Tecnología
+Úrsula Isaura Miró Marin,Audífonos,4018.34,20,Manizales,Edelmiro Lucas Rosales,2025-04-23,Cancelado,80366.8,4018.34,Accesorios
+Sonia de Montes,Celular,1054.16,18,Cartagena,Borja Primitivo Palomino Arranz,2024-10-30,Cancelado,18974.88,948.74,Tecnología
+Espiridión Demetrio Roldan Gallo,Monitor,2235.97,4,Barranquilla,Clotilde Otero Serra,2025-03-25,Cancelado,8943.88,447.19,Tecnología
+Encarnacion Sandoval Colomer,Monitor,3515.23,18,Barranquilla,Adán Segarra Elías,2025-07-16,Cancelado,63274.14,3163.71,Tecnología
+Segismundo Carnero Pou,Monitor,2195.02,6,Cali,Ximena del Suarez,2024-10-23,Pendiente,13170.12,658.51,Tecnología
+Manuel Leon-Franch,Celular,1975.85,5,Manizales,José Manuel Garmendia Lucas,2025-08-23,Cancelado,9879.25,493.96,Tecnología
+Raúl Poza Ribes,Laptop,3964.66,18,Barranquilla,Rosalina Haro Luján,2025-02-10,Cerrado,71363.88,3568.19,Tecnología
+Jose Angel Font Morante,Impresora,3755.0,5,Pereira,Mónica Manuel Tudela,2025-06-26,Pendiente,18775.0,938.75,Oficina
+Maxi Galán Aparicio,Tablet,1676.87,19,Bogotá,Rosaura Benavides Bustos,2024-11-02,Pendiente,31860.53,1593.03,Tecnología
+Nicolasa Caparrós-Verdugo,Impresora,1969.73,2,Cartagena,Eleuterio Granados-Rueda,2025-07-22,Cerrado,3939.46,196.97,Oficina
+Rufina Ripoll Español,Laptop,3222.18,18,Pereira,Lilia Solana Alcalde,2025-06-29,Cerrado,57999.24,2899.96,Tecnología
+Nicolasa Doménech-Moreno,Laptop,1078.0,18,Cartagena,María Teresa Alarcón Pi,2025-08-11,Pendiente,19404.0,970.2,Tecnología
+Reina de Vélez,Impresora,2238.72,13,Barranquilla,José Morillo Blasco,2024-12-29,Cerrado,29103.36,1455.17,Oficina
+Jose Bolaños Cadenas,Teclado,1603.74,19,Medellín,Mariano Garcia Sanz,2025-05-29,Cerrado,30471.06,1523.55,Accesorios
+Gil Toledo Badía,Mouse,4644.0,4,Medellín,Ruth Ochoa Manso,2025-09-08,Cerrado,18576.0,928.8,Accesorios
+César Fabregat Hervia,Impresora,3943.04,8,Cartagena,Baldomero Anaya Rodriguez,2024-12-18,Pendiente,31544.32,1577.22,Oficina
+Paco Arrieta Cantón,Teclado,4712.78,3,Barranquilla,Pía Sanchez Conde,2025-04-29,Cancelado,14138.34,706.92,Accesorios
+Jose Angel Vargas Cabañas,Teclado,3706.36,6,Bogotá,Ani Noriega Roldan,2025-01-15,Cerrado,22238.16,1111.91,Accesorios
+Paca del Roselló,Laptop,791.96,16,Barranquilla,Bernardo Amador Cámara Mulet,2025-06-23,Cancelado,12671.36,633.57,Tecnología
+Ximena Valentina Alcaraz Borrás,Mouse,1353.5,7,Bogotá,Joaquín Benavent-Gutierrez,2025-06-14,Pendiente,9474.5,473.73,Accesorios
+Aurelio Ibañez Barrio,Mouse,4708.41,15,Manizales,Carla Ayuso Castelló,2024-12-11,Cancelado,70626.15,3531.31,Accesorios
+Prudencia Vargas,Audífonos,3025.07,20,Cali,Vito Mur-Bellido,2024-10-23,Cerrado,60501.4,3025.07,Accesorios
+Azucena Arrieta Hoz,Tablet,2546.64,19,Bucaramanga,Paula Ángel,2025-01-28,Cancelado,48386.16,2419.31,Tecnología
+Carlos Bruno Martí Azorin,Audífonos,955.51,11,Medellín,Eva Mora Tovar,2024-11-06,Pendiente,10510.61,525.53,Accesorios
+Narcisa Carretero Pozuelo,Monitor,2116.34,16,Barranquilla,Alonso Molina Lago,2025-05-20,Cerrado,33861.44,1693.07,Tecnología
+Prudencia Perlita Benavides Medina,Monitor,781.39,19,Bogotá,Itziar Espada Gallardo,2025-09-03,Pendiente,14846.41,742.32,Tecnología
+Juan Antonio Sarabia Luque,Teclado,4714.32,9,Bogotá,Jose Francisco Taboada Peláez,2024-10-16,Cerrado,42428.88,2121.44,Accesorios
+Hugo de Calvet,Teclado,3560.93,2,Bogotá,Manuelita Gimeno Hurtado,2025-08-01,Cerrado,7121.86,356.09,Accesorios
+Ambrosio Esteban Gabaldón,Tablet,2750.23,20,Bogotá,Rufina Cardona Cabello,2024-10-06,Cerrado,55004.6,2750.23,Tecnología
+Ale Quintanilla Roldan,Teclado,3279.13,5,Bogotá,Atilio Balduino Vigil Gálvez,2024-12-23,Pendiente,16395.65,819.78,Accesorios
+Fanny Solana Morera,Mouse,1530.85,13,Cartagena,Gerardo Mendizábal Bartolomé,2024-10-11,Cerrado,19901.05,995.05,Accesorios
+Marco del Frías,Monitor,1611.85,3,Pereira,Reynaldo del Herrera,2025-04-04,Cancelado,4835.55,241.78,Tecnología
+Renata Montserrat Belmonte,Laptop,3149.77,3,Manizales,José Luis del Baena,2025-02-01,Cancelado,9449.31,472.47,Tecnología
+Glauco Vigil Narváez,Monitor,1899.7,2,Medellín,Felicidad Crespi Infante,2025-07-18,Cerrado,3799.4,189.97,Tecnología
+Jimena Cayetana Larrea Menéndez,Impresora,3571.14,1,Barranquilla,Candelario Carpio,2024-11-05,Cerrado,3571.14,178.56,Oficina
+Febe Peinado,Audífonos,3289.97,12,Manizales,Roque Caparrós Hernandez,2024-11-24,Cerrado,39479.64,1973.98,Accesorios
+Marcia Andreu Manso,Celular,2340.39,18,Barranquilla,Amarilis Arnau-Parejo,2024-10-23,Cerrado,42127.02,2106.35,Tecnología
+Rocío Ignacia Iñiguez Sabater,Tablet,4101.48,20,Cartagena,Beatriz del Padilla,2025-07-11,Cancelado,82029.6,4101.48,Tecnología
+Román Caparrós-Arjona,Teclado,2461.75,12,Cartagena,Ainoa Vázquez Marqués,2025-06-14,Cerrado,29541.0,1477.05,Accesorios
+Pastor Guillermo Beltrán Pedraza,Tablet,3064.66,8,Medellín,Rafa Bernabé Segura Alegria,2025-07-10,Cerrado,24517.28,1225.86,Tecnología
+Jordana Llorens,Impresora,3954.18,11,Bogotá,Jose Ramón Bosch-Ballesteros,2024-12-18,Cerrado,43495.98,2174.8,Oficina
+Manuela Narváez Barros,Tablet,2614.51,6,Cartagena,Soledad Quirós,2025-08-16,Cerrado,15687.06,784.35,Tecnología
+León Pallarès Barros,Mouse,4460.92,20,Bucaramanga,Andrea Llopis-López,2024-11-06,Cerrado,89218.4,4460.92,Accesorios
+Amor Carreño Luque,Laptop,1664.81,2,Cartagena,Eleuterio Mulet Patiño,2025-01-30,Cerrado,3329.62,166.48,Tecnología
+Mónica Vallejo-Perea,Teclado,3620.64,18,Bogotá,Luisa Ordóñez Caballero,2025-02-04,Pendiente,65171.52,3258.58,Accesorios
+Amador Palomo,Audífonos,1433.44,12,Manizales,Amando Caro,2025-05-29,Pendiente,17201.28,860.06,Accesorios
+Aurora del Lumbreras,Mouse,4324.16,18,Manizales,Apolinar Ángel,2024-12-04,Cancelado,77834.88,3891.74,Accesorios
+Francisco Javier Roldán Cal,Tablet,2066.8,19,Bogotá,María Del Carmen Itziar Arco Blanch,2025-03-01,Pendiente,39269.2,1963.46,Tecnología
+Elías Borrell Vall,Celular,1482.45,20,Medellín,Adela Palacio-Salinas,2024-12-14,Cerrado,29649.0,1482.45,Tecnología
+María Fernanda Alarcón-Niño,Audífonos,843.27,3,Cali,Noemí Adadia Neira,2024-12-29,Cerrado,2529.81,126.49,Accesorios
+Régulo Armengol Paredes,Audífonos,4678.22,10,Barranquilla,Jacobo Velasco Mas,2025-05-07,Cancelado,46782.2,2339.11,Accesorios
+Áurea del Yáñez,Tablet,618.71,6,Manizales,Leonel Maestre Luz,2024-11-22,Pendiente,3712.26,185.61,Tecnología
+Nilo Catalán Palau,Teclado,3048.64,13,Bucaramanga,Lucila Ariza Gutiérrez,2025-07-16,Cerrado,39632.32,1981.62,Accesorios
+Fernando Bejarano-Gárate,Mouse,1674.1,17,Bucaramanga,Che del Rivas,2025-09-14,Pendiente,28459.7,1422.99,Accesorios
+Nidia Becerra Caparrós,Mouse,1315.15,1,Cartagena,Telmo Barros Verdugo,2024-12-28,Cancelado,1315.15,65.76,Accesorios
+Albano Mate Moya,Audífonos,4323.45,20,Manizales,Valeria Tapia Arrieta,2025-01-23,Cancelado,86469.0,4323.45,Accesorios
+Darío Blanco Sosa,Tablet,1009.97,1,Cali,Eloísa Blasco Pelayo,2024-10-01,Cerrado,1009.97,50.5,Tecnología
+Lalo Bas-Navarrete,Monitor,2007.94,16,Medellín,Odalys Saldaña Valcárcel,2024-10-19,Cerrado,32127.04,1606.35,Tecnología
+Marianela Gras Salvà,Laptop,3196.09,20,Bogotá,Yago Barreda Gálvez,2025-06-26,Cerrado,63921.8,3196.09,Tecnología
+Chema Jerez Arenas,Monitor,1407.46,6,Manizales,Maricruz Requena Planas,2025-04-30,Cancelado,8444.76,422.24,Tecnología
+Severo Garcia Belda,Teclado,1516.77,10,Cartagena,Desiderio Arnal,2025-01-30,Pendiente,15167.7,758.39,Accesorios
+Camila Palomo-Olmo,Mouse,2308.96,16,Pereira,Flora Gomis Rovira,2025-09-22,Pendiente,36943.36,1847.17,Accesorios
+Salvador Ayuso Iborra,Impresora,2573.1,13,Bucaramanga,Reina Nadal Piquer,2025-09-16,Cerrado,33450.3,1672.52,Oficina
+Irma Pomares Mármol,Teclado,1210.79,7,Cartagena,Basilio Pino Cabanillas,2025-03-14,Pendiente,8475.53,423.78,Accesorios
+Glauco Lladó Manjón,Tablet,3128.62,5,Medellín,Abraham Cornejo Gargallo,2025-02-22,Cancelado,15643.1,782.16,Tecnología
+Elodia Valenciano Cámara,Impresora,302.81,5,Bucaramanga,Melisa Prado Meléndez,2024-10-11,Cancelado,1514.05,75.7,Oficina
+Luz Bernad,Monitor,3729.15,18,Cali,Heraclio Ariño,2024-10-23,Cancelado,67124.7,3356.24,Tecnología
+Albino Cuesta Mayol,Laptop,2992.42,10,Manizales,Belén Ferreras-Tejada,2025-05-17,Cerrado,29924.2,1496.21,Tecnología
+Rogelio Ponce Crespo,Impresora,2154.67,8,Medellín,Soledad Hoyos Vazquez,2024-12-02,Cancelado,17237.36,861.87,Oficina
+Brígida Goicoechea Sotelo,Mouse,3248.43,9,Cali,Manuelita Ámbar Valencia Peralta,2025-06-04,Cancelado,29235.87,1461.79,Accesorios
+Ciro Roldán Posada,Tablet,3710.2,18,Bucaramanga,José Manuel del Ávila,2025-05-01,Cerrado,66783.6,3339.18,Tecnología
+Anita Borrego,Laptop,3825.15,15,Bucaramanga,Graciela Pla,2025-06-24,Cerrado,57377.25,2868.86,Tecnología
+Rebeca Jimenez Salvador,Monitor,4022.53,17,Pereira,Leandra Rosenda Fernández Baquero,2025-02-13,Cancelado,68383.01,3419.15,Tecnología
+Estefanía Bermúdez Priego,Teclado,3952.27,1,Bogotá,Marcela Agustín Escribano,2025-09-05,Cerrado,3952.27,197.61,Accesorios
+Aitana Pagès Esteban,Impresora,2927.66,18,Cartagena,Eloy Adadia Corominas,2025-06-29,Pendiente,52697.88,2634.89,Oficina
+Francisco Jose Sancho,Impresora,648.77,15,Medellín,Gabino Alsina Ríos,2025-07-24,Cerrado,9731.55,486.58,Oficina
+Abilio Merino Barón,Celular,1235.23,9,Manizales,Pastor Plaza Huerta,2025-05-09,Pendiente,11117.07,555.85,Tecnología
+Alfredo Cabeza Blanch,Laptop,961.68,13,Cartagena,Olimpia Palomar Berrocal,2024-10-02,Cerrado,12501.84,625.09,Tecnología
+Angelino Mancebo Burgos,Impresora,4367.25,5,Medellín,Domitila Milla Palau,2024-11-10,Pendiente,21836.25,1091.81,Oficina
+Montserrat Tirado-Alcázar,Impresora,464.18,11,Cali,Eduardo Mancebo,2025-08-19,Pendiente,5105.98,255.3,Oficina
+Tania del Elorza,Teclado,1317.12,7,Manizales,Jose Ramón Zapata Mate,2025-02-02,Cancelado,9219.84,460.99,Accesorios
+Trinidad Jódar Aguilar,Celular,3138.96,20,Cartagena,Débora del Lamas,2025-06-22,Pendiente,62779.2,3138.96,Tecnología
+Emma Sainz Cifuentes,Impresora,1255.39,11,Barranquilla,Sigfrido Pastor Ferrándiz,2025-08-14,Cancelado,13809.29,690.46,Oficina
+Dolores Ocaña,Mouse,242.14,6,Pereira,Manu Gallo-Simó,2025-09-15,Cerrado,1452.84,72.64,Accesorios
+Venceslás de Alberto,Celular,1657.78,6,Medellín,Palmira Perelló Escolano,2025-07-21,Cerrado,9946.68,497.33,Tecnología
+Brígida Feijoo Taboada,Teclado,1986.7,15,Cartagena,Esteban García Miró,2025-04-14,Cerrado,29800.5,1490.03,Accesorios
+Adelaida Sedano Cueto,Celular,207.89,10,Barranquilla,Paca Poza,2025-03-03,Cancelado,2078.9,103.95,Tecnología
+Maristela Zabala Oliva,Impresora,485.96,9,Pereira,Adelardo Cañizares Linares,2024-11-07,Pendiente,4373.64,218.68,Oficina
+Elisabet Blasco Rosa,Monitor,2718.89,15,Barranquilla,Adelaida Gabaldón Tudela,2025-08-07,Cancelado,40783.35,2039.17,Tecnología
+Faustino Ignacio Bernat Fuertes,Impresora,4302.41,8,Bucaramanga,Filomena Boix Solsona,2024-11-18,Cancelado,34419.28,1720.96,Oficina
+Carina Agustín Aliaga,Monitor,3713.11,7,Manizales,Iván Valdés Valero,2024-12-07,Cancelado,25991.77,1299.59,Tecnología
+Otilia Posada Simó,Impresora,776.41,5,Barranquilla,Eliana Susana Anaya Gelabert,2025-02-14,Cancelado,3882.05,194.1,Oficina
+Tatiana Andres Calleja,Audífonos,3575.12,5,Manizales,Nerea Lillo Gras,2024-10-03,Cerrado,17875.6,893.78,Accesorios
+Apolonia Portero Gabaldón,Mouse,2410.78,8,Medellín,Gema Antúnez Izaguirre,2025-09-08,Pendiente,19286.24,964.31,Accesorios
+Marisol Azcona Lamas,Audífonos,977.85,17,Manizales,Fabricio Gracia Jaén,2025-08-04,Cancelado,16623.45,831.17,Accesorios
+Nico Mateo Escamilla,Mouse,3510.29,19,Barranquilla,Ricardo Pablo Tejada,2024-11-05,Cerrado,66695.51,3334.78,Accesorios
+Gil Grande Lumbreras,Audífonos,3917.18,13,Bucaramanga,Segismundo Santamaría Sancho,2025-02-26,Cancelado,50923.34,2546.17,Accesorios
+Magdalena Teruel Belmonte,Celular,356.12,15,Bogotá,Jordana Santamaría,2024-11-12,Cancelado,5341.8,267.09,Tecnología
+Plácido Gargallo,Monitor,191.36,12,Cali,María Teresa Gala Gil Río,2025-02-09,Cerrado,2296.32,114.82,Tecnología
+Edmundo de Piñol,Celular,868.18,12,Barranquilla,Atilio Enrique Riera Gonzalo,2024-09-26,Pendiente,10418.16,520.91,Tecnología
+Celestino Vendrell Piñol,Mouse,3691.93,8,Cali,Teófilo Ordóñez Ugarte,2024-11-01,Cerrado,29535.44,1476.77,Accesorios
+Encarna Portero Garzón,Impresora,3624.91,14,Manizales,Melania Fonseca Peñas,2025-04-04,Cancelado,50748.74,2537.44,Oficina
+Nazaret Apolonia Luz Salvador,Celular,600.35,2,Medellín,Manuela del Montero,2025-08-03,Cancelado,1200.7,60.04,Tecnología
+Olga Amador Pinto,Mouse,2340.73,16,Bogotá,Esmeralda Tamayo Mesa,2025-06-27,Cerrado,37451.68,1872.58,Accesorios
+Isidro Crespo Luján,Monitor,707.15,15,Pereira,Octavia Montaña Noguera,2025-09-13,Pendiente,10607.25,530.36,Tecnología
+Amílcar Olmo Heras,Mouse,1216.83,13,Cali,Pastora Rojas-Mate,2025-05-30,Cerrado,15818.79,790.94,Accesorios
+Chema Valls González,Impresora,4475.18,5,Bucaramanga,David Palacios Jaén,2025-07-22,Cerrado,22375.9,1118.8,Oficina
+Patricio Miró,Mouse,3930.08,4,Cali,Felix Capdevila,2025-05-26,Cerrado,15720.32,786.02,Accesorios
+Víctor Luján Lerma,Audífonos,1149.22,8,Medellín,Celestina Patiño Rosell,2025-08-02,Cancelado,9193.76,459.69,Accesorios
+Soraya Coca Alemán,Laptop,4581.83,7,Cali,Sonia Barrio Porras,2025-09-21,Cancelado,32072.81,1603.64,Tecnología
+Juanita Salmerón Cardona,Laptop,287.76,3,Bogotá,María Jesús Ariel Izaguirre Lara,2025-01-11,Cancelado,863.28,43.16,Tecnología
+Fabián Pi Clemente,Audífonos,1592.22,11,Bogotá,Rosalina de Castillo,2025-01-23,Cancelado,17514.42,875.72,Accesorios
+África Vara Gargallo,Impresora,878.16,16,Manizales,Fabiana Benet Merino,2025-05-30,Cancelado,14050.56,702.53,Oficina
+Clemente Benito Palacio,Impresora,417.64,15,Bucaramanga,Brígida Salvà Abascal,2025-08-18,Cancelado,6264.6,313.23,Oficina
+Nicolás Pablo Valentín,Celular,1815.31,3,Manizales,Celso Garzón-Maldonado,2025-01-29,Cerrado,5445.93,272.3,Tecnología
+Encarna de Vila,Tablet,3964.46,16,Manizales,Héctor Rocamora Cerdán,2025-03-28,Cancelado,63431.36,3171.57,Tecnología
+Lilia Quintero Benitez,Mouse,1969.72,18,Medellín,Clarisa Guzmán-Ferrera,2025-04-26,Cancelado,35454.96,1772.75,Accesorios
+Eustaquio Garcés,Tablet,1867.26,17,Medellín,Juanito Jordán Fabregat,2025-07-11,Cerrado,31743.42,1587.17,Tecnología
+Inocencio Tena Heras,Impresora,2602.39,20,Barranquilla,Celso Garcés Menéndez,2024-11-15,Cerrado,52047.8,2602.39,Oficina
+Leonor Céspedes Carbó,Laptop,1090.01,20,Cali,Lupe Posada Merino,2025-05-10,Pendiente,21800.2,1090.01,Tecnología
+Imelda Marta Gallart Godoy,Audífonos,3678.89,4,Bogotá,María Cristina Salas Avilés,2025-08-25,Cerrado,14715.56,735.78,Accesorios
+Paca Fajardo Prado,Mouse,459.68,16,Pereira,Prudencio Peiró Delgado,2025-07-12,Cancelado,7354.88,367.74,Accesorios
+Daniela Barberá Prado,Mouse,1652.44,20,Manizales,Carmen Almeida Garay,2025-05-10,Cancelado,33048.8,1652.44,Accesorios
+Felipa Higueras-Gallego,Laptop,1890.16,6,Cartagena,Imelda Ferrer Arnau,2025-02-15,Cerrado,11340.96,567.05,Tecnología
+Adelaida Hernández,Impresora,2762.57,10,Cali,Ale Duque Rivero,2025-07-27,Cancelado,27625.7,1381.29,Oficina
+Felisa Suárez Antón,Mouse,1688.2,19,Cartagena,Javi Ezequiel Ferreras Santamaria,2024-12-21,Pendiente,32075.8,1603.79,Accesorios
+Ricardo Ferrán,Impresora,3338.93,3,Barranquilla,Juanita Bueno,2025-06-23,Pendiente,10016.79,500.84,Oficina
+Eulalia Santana Carranza,Celular,3354.27,8,Barranquilla,Teresita Perez Ferrer,2025-01-22,Cancelado,26834.16,1341.71,Tecnología
+Calista Nicolás Huerta,Monitor,3130.14,10,Cali,Socorro del Carvajal,2024-09-30,Pendiente,31301.4,1565.07,Tecnología
+Clotilde del Coloma,Mouse,4062.97,10,Bucaramanga,Fabiana Aroa Carrión Rocamora,2025-03-21,Cancelado,40629.7,2031.48,Accesorios
+María Manuela Rocamora Domínguez,Impresora,1175.07,15,Bogotá,Manuelita Benavides Pareja,2025-05-05,Cerrado,17626.05,881.3,Oficina
+Paola Ángel Bayón,Impresora,3452.48,10,Pereira,Trini Valenzuela Blanca,2025-01-15,Cerrado,34524.8,1726.24,Oficina
+Donato Onofre Castilla Gómez,Teclado,4639.89,11,Cali,Bernardino Cándido Ochoa Ferrando,2025-04-26,Pendiente,51038.79,2551.94,Accesorios
+Mauricio Suarez Marin,Impresora,4341.69,4,Pereira,Cloe Lorenzo-Guardiola,2024-12-02,Cancelado,17366.76,868.34,Oficina
+Nadia Méndez Duran,Audífonos,2600.84,8,Cartagena,Yago Martínez-Rivas,2024-11-07,Pendiente,20806.72,1040.34,Accesorios
+Marciano Germán Ayllón Gargallo,Mouse,3085.77,8,Barranquilla,Rosalva Acuña,2025-03-10,Cancelado,24686.16,1234.31,Accesorios
+José Antonio del Aznar,Teclado,2741.2,14,Manizales,Pascuala Manuel Julián,2025-04-10,Cancelado,38376.8,1918.84,Accesorios
+Román de Melero,Impresora,1959.66,13,Medellín,Flor Ramirez Aliaga,2025-06-09,Cerrado,25475.58,1273.78,Oficina
+Visitación Ros Yáñez,Monitor,159.42,7,Bogotá,Luis Miguel Gomis,2024-10-04,Cerrado,1115.94,55.8,Tecnología
+Soraya Bustos Céspedes,Teclado,600.72,12,Cartagena,Amarilis Tovar,2025-06-21,Pendiente,7208.64,360.43,Accesorios
+Aureliano Vizcaíno Rosell,Teclado,1135.69,5,Cartagena,Jose Ramón Casanovas-Valenzuela,2025-06-28,Pendiente,5678.45,283.92,Accesorios
+María José de Prieto,Tablet,2332.17,18,Manizales,Maximiliano Esteban Jaume,2025-07-16,Cancelado,41979.06,2098.95,Tecnología
+Georgina Bartolomé Castelló,Celular,3143.08,19,Manizales,Alma Alberto-Millán,2025-06-09,Cerrado,59718.52,2985.93,Tecnología
+Venceslás Edu Cervera Perea,Celular,4601.95,14,Cartagena,Kike Ayllón,2024-11-05,Cerrado,64427.3,3221.37,Tecnología
+Gisela Pareja Beltrán,Celular,3142.06,9,Cali,Gilberto Mayol Benito,2024-12-07,Pendiente,28278.54,1413.93,Tecnología
+Celestina del Ayuso,Teclado,1621.03,12,Bucaramanga,Marta Suárez,2024-10-29,Pendiente,19452.36,972.62,Accesorios
+Fabián Bello-Luna,Mouse,3354.55,1,Medellín,Baldomero Salvà Castelló,2025-03-06,Cerrado,3354.55,167.73,Accesorios
+Nayara de Losa,Laptop,3691.53,4,Barranquilla,Isaura del Atienza,2024-12-11,Cancelado,14766.12,738.31,Tecnología
+Ximena Alcalá Arce,Mouse,4424.42,12,Cali,Susanita Gabaldón Zabala,2025-04-02,Cerrado,53093.04,2654.65,Accesorios
+Salud Blanca Portillo,Tablet,1009.25,17,Manizales,Raimundo Prats-Morcillo,2024-12-25,Pendiente,17157.25,857.86,Tecnología
+Flavio Ruy Benavent Puga,Monitor,945.74,9,Cali,Teófilo Luján-Huerta,2024-10-11,Cerrado,8511.66,425.58,Tecnología
+Joan Manrique Rosado,Laptop,1223.35,7,Bogotá,Raúl Benitez-Pomares,2025-03-16,Cerrado,8563.45,428.17,Tecnología
+Belen Salvador Riera,Audífonos,2178.21,10,Medellín,Eliana Amelia Valero Jover,2025-05-06,Cancelado,21782.1,1089.11,Accesorios
+Albano del Martínez,Impresora,2162.72,14,Medellín,Anselma Lladó Pagès,2025-07-10,Pendiente,30278.08,1513.9,Oficina
+Fabio Pastor Chaves,Teclado,1574.5,2,Bogotá,Rosa Milagros Piñol Franch,2025-07-21,Cancelado,3149.0,157.45,Accesorios
+Alma Martinez-Carlos,Tablet,1360.82,8,Cartagena,Macario Salgado Serrano,2025-05-19,Cancelado,10886.56,544.33,Tecnología
+Miriam Sotelo-Belmonte,Teclado,1949.64,10,Bogotá,Natalio Bou,2025-01-30,Cancelado,19496.4,974.82,Accesorios
+Isaías Isidoro Chaves Paredes,Teclado,3650.21,15,Medellín,Dorita Gras Luís,2025-04-06,Cancelado,54753.15,2737.66,Accesorios
+Benjamín Arteaga Galindo,Teclado,3841.72,17,Barranquilla,Leoncio Jerez Araujo,2025-07-23,Cerrado,65309.24,3265.46,Accesorios
+Soledad Vélez Briones,Mouse,4508.83,3,Pereira,Tomasa del Iglesias,2025-04-22,Cerrado,13526.49,676.32,Accesorios
+Pía Rios,Laptop,3333.91,20,Manizales,Esperanza Ramón Albero,2025-03-28,Pendiente,66678.2,3333.91,Tecnología
+María Belén Plaza-Jerez,Audífonos,564.65,8,Barranquilla,Abigaíl Sainz Armengol,2025-06-14,Cancelado,4517.2,225.86,Accesorios
+Dolores Tomás Mateu,Impresora,3482.99,13,Manizales,Víctor Iñiguez Menéndez,2024-10-03,Pendiente,45278.87,2263.94,Oficina
+Elisabet Bellido Rocamora,Celular,1248.49,7,Cartagena,Petrona Alcolea Escrivá,2025-02-10,Pendiente,8739.43,436.97,Tecnología
+Nuria Riera Madrigal,Impresora,4633.41,19,Barranquilla,José Manuel Baró-Donoso,2025-05-12,Cerrado,88034.79,4401.74,Oficina
+Daniela Cortes-Cobos,Tablet,1504.91,20,Pereira,Albert Zamora Rubio,2025-02-07,Pendiente,30098.2,1504.91,Tecnología
+Hortensia Agustín,Monitor,1036.24,4,Pereira,Eugenio Diaz Rincón,2024-10-16,Cancelado,4144.96,207.25,Tecnología
+Isabela del Espejo,Celular,1714.49,1,Medellín,Marisol Navas Verdugo,2025-06-01,Cerrado,1714.49,85.72,Tecnología
+María Luisa de Haro,Teclado,169.12,10,Cali,Máxima Coloma,2025-03-22,Cancelado,1691.2,84.56,Accesorios
+Balduino Perelló Juárez,Celular,2971.1,17,Pereira,Che Ramis,2025-04-28,Cancelado,50508.7,2525.43,Tecnología
+José Estevez Batalla,Mouse,4387.19,5,Barranquilla,Baudelio Guitart Bernat,2025-05-02,Pendiente,21935.95,1096.8,Accesorios
+Rufina Liliana Galvez Salmerón,Audífonos,482.05,8,Bogotá,Albino Barbero,2025-07-10,Cerrado,3856.4,192.82,Accesorios
+Buenaventura Alberola Salmerón,Tablet,4483.1,3,Bogotá,Artemio Echevarría Agustín,2024-12-02,Pendiente,13449.3,672.47,Tecnología
+María Ángeles del Fuertes,Monitor,3576.6,18,Bogotá,Lucio Ribas-Priego,2024-11-25,Cerrado,64378.8,3218.94,Tecnología
+Azucena Navas,Audífonos,762.38,9,Bucaramanga,Primitivo Millán-Pardo,2025-03-02,Cerrado,6861.42,343.07,Accesorios
+Loreto del Ferrando,Mouse,3813.82,6,Manizales,Cándido Barragán-Vega,2025-05-20,Pendiente,22882.92,1144.15,Accesorios
+Cecilia Armengol Giménez,Celular,4875.59,6,Manizales,Catalina Iris Serna Sacristán,2024-11-17,Cancelado,29253.54,1462.68,Tecnología
+Isa Marin Pastor,Audífonos,221.12,3,Bucaramanga,Marisela Sanabria Sánchez,2025-05-24,Cancelado,663.36,33.17,Accesorios
+Juanito de Corral,Monitor,2958.47,12,Cali,Jeremías Calzada Ochoa,2024-10-21,Cancelado,35501.64,1775.08,Tecnología
+Carlito Abril Porta,Impresora,4075.84,9,Barranquilla,Roque Arévalo Conde,2025-01-13,Cerrado,36682.56,1834.13,Oficina
+María Manuela Vallés Ugarte,Tablet,3962.36,20,Manizales,Amalia Antón Gimeno,2025-09-04,Cerrado,79247.2,3962.36,Tecnología
+Pascual Rodríguez Pi,Tablet,1375.63,14,Medellín,Candelario Linares Falcón,2024-12-19,Cancelado,19258.82,962.94,Tecnología
+Amalia Casas Galindo,Tablet,2723.9,17,Cali,Onofre del Bermúdez,2025-04-08,Cerrado,46306.3,2315.32,Tecnología
+Moreno Larrea-Carpio,Monitor,4818.47,6,Bucaramanga,Rita Nydia Pinto Flor,2025-03-28,Cancelado,28910.82,1445.54,Tecnología
+Norberto Mate Portero,Impresora,144.18,11,Pereira,Marianela Sobrino Parra,2024-11-13,Cancelado,1585.98,79.3,Oficina
+Cándida Ortega Vilalta,Monitor,107.78,5,Manizales,María Fernanda Lerma,2024-11-18,Pendiente,538.9,26.95,Tecnología
+Nadia Castrillo Ramirez,Celular,3140.28,7,Cartagena,Victor Manuel Pulido-Donaire,2025-06-20,Pendiente,21981.96,1099.1,Tecnología
+Daniel Sanmiguel Losa,Mouse,976.4,20,Manizales,Agustina Gallardo Priego,2025-01-03,Cerrado,19528.0,976.4,Accesorios
+Begoña Valcárcel-Carreras,Monitor,4490.44,15,Manizales,Elena Salmerón-Prats,2024-10-04,Cancelado,67356.6,3367.83,Tecnología
+Primitivo de Osorio,Monitor,260.33,9,Pereira,Buenaventura Lumbreras Iriarte,2025-03-06,Cerrado,2342.97,117.15,Tecnología
+Anselma de Llobet,Laptop,2247.12,6,Cali,Mariano Alemany Zurita,2025-08-14,Cancelado,13482.72,674.14,Tecnología
+Diego Roselló-Toro,Impresora,488.59,19,Cartagena,Jafet Tello Cruz,2025-08-26,Pendiente,9283.21,464.16,Oficina
+Azeneth del Parejo,Impresora,4396.1,16,Barranquilla,Alfredo Gil Nebot,2025-07-14,Cerrado,70337.6,3516.88,Oficina
+Maricruz Samper Ayala,Tablet,4127.14,9,Cartagena,Geraldo Arjona,2025-05-15,Cerrado,37144.26,1857.21,Tecnología
+Edu Clemente,Celular,2064.53,14,Barranquilla,Victoria Bartolomé Moreno,2025-08-17,Cancelado,28903.42,1445.17,Tecnología
+Eugenia Ocaña Villegas,Monitor,3629.75,6,Manizales,Dimas Vélez-Medina,2025-08-19,Pendiente,21778.5,1088.92,Tecnología
+Julia Baquero Taboada,Monitor,563.4,5,Barranquilla,Jesús Borrás,2025-03-28,Cerrado,2817.0,140.85,Tecnología
+Consuela Bayo-Pavón,Tablet,179.74,19,Cartagena,Hortensia Malo Borrego,2025-03-02,Pendiente,3415.06,170.75,Tecnología
+Zacarías de Rius,Monitor,347.0,7,Medellín,Bernardita Serra,2025-08-31,Cancelado,2429.0,121.45,Tecnología
+Luciana de Gibert,Monitor,4096.65,2,Manizales,Emiliana Soler Manrique,2024-11-11,Pendiente,8193.3,409.66,Tecnología
+Victoria Marí,Teclado,2621.67,14,Barranquilla,Lara Benavides-Donoso,2024-12-12,Cancelado,36703.38,1835.17,Accesorios
+Domitila Moreno Bartolomé,Celular,3733.92,16,Barranquilla,Ale Vilanova,2025-09-01,Cancelado,59742.72,2987.14,Tecnología
+Pía Loida Muñoz Gelabert,Impresora,3323.5,10,Cali,Palmira Marín Gisbert,2025-09-14,Pendiente,33235.0,1661.75,Oficina
+Fortunato Soria-Castro,Monitor,1938.51,8,Pereira,Adelardo Arévalo Español,2025-06-17,Cancelado,15508.08,775.4,Tecnología
+Simón Ayllón Cortes,Mouse,2195.75,13,Barranquilla,Imelda Pizarro Rincón,2025-05-03,Cerrado,28544.75,1427.24,Accesorios
+Inmaculada Salas Viñas,Monitor,1892.09,16,Cali,Salvador Lupe Polo Solana,2025-02-22,Pendiente,30273.44,1513.67,Tecnología
+Luciana Pinedo,Celular,2939.56,20,Bogotá,Ruben Mate Abella,2024-10-23,Pendiente,58791.2,2939.56,Tecnología
+Rosalina de Verdejo,Impresora,837.36,17,Cartagena,Belén Blasco Chaparro,2025-04-27,Cancelado,14235.12,711.76,Oficina
+Primitivo del Escudero,Tablet,468.18,18,Pereira,Tere Llanos Beltrán,2024-09-30,Pendiente,8427.24,421.36,Tecnología
+Eladio Sáez Losa,Teclado,2754.64,14,Bucaramanga,Anna Barrena,2025-04-05,Cancelado,38564.96,1928.25,Accesorios
+Macario Roda Salom,Teclado,4061.75,20,Cali,Reyna Franch Ayllón,2025-03-24,Cerrado,81235.0,4061.75,Accesorios
+Felipe Velázquez Andres,Mouse,3498.9,13,Manizales,Antonia Macarena Sedano Antúnez,2025-05-16,Pendiente,45485.7,2274.28,Accesorios
+Evita Antúnez Calderón,Audífonos,1546.21,16,Cali,Fanny Villanueva,2025-03-27,Cerrado,24739.36,1236.97,Accesorios
+Consuelo Gallart Jover,Laptop,100.43,16,Barranquilla,Sarita de Luque,2024-10-28,Cancelado,1606.88,80.34,Tecnología
+Ignacio del Beltrán,Monitor,3639.27,5,Medellín,Manuela del Roura,2024-09-28,Cerrado,18196.35,909.82,Tecnología
+Florencia Teresita Jaume Carnero,Audífonos,1269.04,16,Manizales,Luciano Izaguirre Arnal,2024-11-05,Cancelado,20304.64,1015.23,Accesorios
+Visitación Iborra Guzmán,Tablet,3039.87,13,Cartagena,Sigfrido de Alcázar,2025-04-26,Cancelado,39518.31,1975.92,Tecnología
+Tito Cáceres Leiva,Audífonos,715.4,6,Pereira,Lilia Franco Lozano,2025-06-11,Cancelado,4292.4,214.62,Accesorios
+Enrique Villalba Cañas,Celular,3892.81,16,Manizales,Porfirio Naranjo Ayllón,2025-06-30,Pendiente,62284.96,3114.25,Tecnología
+Felicia Pizarro,Celular,4484.59,9,Pereira,Áurea de Rebollo,2025-01-19,Cancelado,40361.31,2018.07,Tecnología
+Nereida Encarnacion Carnero Bravo,Tablet,622.89,17,Bucaramanga,Georgina Cerro Sabater,2024-10-01,Pendiente,10589.13,529.46,Tecnología
+Dora Quirós Artigas,Laptop,4345.14,10,Bucaramanga,Eloy Arranz Rojas,2025-08-22,Cancelado,43451.4,2172.57,Tecnología
+Felipa Montesinos-Alonso,Teclado,2764.16,10,Manizales,Serafina Marin Carlos,2024-10-28,Cerrado,27641.6,1382.08,Accesorios
+Candelario Fuente Gámez,Impresora,4925.42,17,Cali,Rafael del Parra,2025-09-04,Pendiente,83732.14,4186.61,Oficina
+Marino de Heras,Monitor,332.88,2,Medellín,Jenaro Sanz Prats,2024-11-26,Cerrado,665.76,33.29,Tecnología
+Dani Villaverde,Tablet,1365.3,4,Bucaramanga,Celso Segarra,2025-04-18,Cancelado,5461.2,273.06,Tecnología
+Renato Montserrat Robledo,Celular,2053.34,9,Bogotá,Begoña Palomino Puente,2025-03-03,Cerrado,18480.06,924.0,Tecnología
+Ignacia Fiol Goicoechea,Celular,2868.99,16,Bucaramanga,Heliodoro Andreu Badía,2024-11-16,Pendiente,45903.84,2295.19,Tecnología
+Elisa Dueñas Hoz,Celular,3606.26,18,Bogotá,Calisto Villanueva Hernandez,2024-11-15,Pendiente,64912.68,3245.63,Tecnología
+María Manuela Valcárcel Páez,Monitor,1761.36,19,Medellín,María Manuela Tudela Jover,2025-05-06,Cancelado,33465.84,1673.29,Tecnología
+Félix Yáñez Calderón,Tablet,4094.81,14,Manizales,Cayetana Valentín Martin,2024-12-19,Cerrado,57327.34,2866.37,Tecnología
+Jessica Peiró Cabanillas,Laptop,2153.23,12,Cali,Dorita Rosado,2025-03-15,Cancelado,25838.76,1291.94,Tecnología
+Enrique Arnaiz Alberola,Teclado,4725.22,8,Barranquilla,Zacarías de Silva,2025-01-15,Pendiente,37801.76,1890.09,Accesorios
+Sandalio Verdú Rocamora,Impresora,1702.09,14,Manizales,Mauricio Benavent Carreras,2025-09-20,Cancelado,23829.26,1191.46,Oficina
+Fidel Baltasar Padilla Barceló,Teclado,1270.84,7,Barranquilla,Benita Alvarado-Cabeza,2024-10-17,Cerrado,8895.88,444.79,Accesorios
+Chema Bárcena,Laptop,4125.84,2,Bogotá,José Antonio Giralt,2025-09-04,Cerrado,8251.68,412.58,Tecnología
+Juan Manuel Juan Manuel Gomila Benavides,Celular,4059.02,12,Pereira,Ambrosio Rivas,2025-04-09,Cerrado,48708.24,2435.41,Tecnología
+Celestina Dafne Feliu Lucas,Audífonos,2160.08,12,Cartagena,Mirta Sanz Franch,2024-11-11,Cerrado,25920.96,1296.05,Accesorios
+Amparo de Montoya,Tablet,4564.4,2,Manizales,Jose Luis Estevez Franco,2024-11-11,Cancelado,9128.8,456.44,Tecnología
+Jacinta Crespo Viña,Mouse,2549.39,18,Cartagena,Adelina Ripoll Posada,2024-10-14,Pendiente,45889.02,2294.45,Accesorios
+León Sotelo Verdejo,Teclado,4500.89,17,Bogotá,Salomé Garcia Salazar,2025-08-27,Cerrado,76515.13,3825.76,Accesorios
+Ruy Cabrera Hoyos,Tablet,507.76,16,Pereira,Rosalina Roman Carballo,2025-02-23,Cerrado,8124.16,406.21,Tecnología
+Luz Cintia Guzman Tenorio,Audífonos,1167.96,6,Bogotá,Charo de Vega,2024-10-16,Cerrado,7007.76,350.39,Accesorios
+Sigfrido Cobo-Zabaleta,Teclado,4224.58,9,Cartagena,Valentín Cabanillas-Echeverría,2025-01-16,Pendiente,38021.22,1901.06,Accesorios
+Oriana Anglada-Marqués,Monitor,4255.15,12,Pereira,Gloria Melero,2025-02-25,Cerrado,51061.8,2553.09,Tecnología
+Josefina Coral Valencia Cases,Monitor,153.37,13,Pereira,Ricarda Atienza,2025-05-29,Cerrado,1993.81,99.69,Tecnología
+Esteban Juan José Abril Azorin,Impresora,4836.3,20,Barranquilla,Isabel Ruiz Navarrete,2024-10-11,Cerrado,96726.0,4836.3,Oficina
+Toño Batalla-Naranjo,Mouse,1865.02,4,Manizales,Carmelita Álvaro Rodriguez,2025-05-06,Pendiente,7460.08,373.0,Accesorios
+Alma Benitez Guzman,Tablet,3139.57,3,Bucaramanga,Osvaldo Luz-Martinez,2025-05-27,Cancelado,9418.71,470.94,Tecnología
+Aarón Hurtado Báez,Tablet,1428.95,13,Bogotá,Mateo Tirado Arcos,2025-06-01,Cancelado,18576.35,928.82,Tecnología
+Montserrat Luz,Monitor,4026.84,14,Bogotá,Yago Cózar,2024-12-28,Pendiente,56375.76,2818.79,Tecnología
+Luciano Diez Arana,Teclado,3902.87,15,Cali,Nerea Sainz Gargallo,2025-03-25,Cancelado,58543.05,2927.15,Accesorios
+Eutimio Pedraza Giner,Tablet,4005.85,18,Medellín,Jimena Navarrete Cortes,2025-01-28,Pendiente,72105.3,3605.27,Tecnología
+Rufino Salmerón Urrutia,Mouse,4646.16,7,Pereira,Paloma Castro Cuevas,2024-10-17,Cancelado,32523.12,1626.16,Accesorios
+Begoña Baena Pozuelo,Audífonos,4982.85,16,Pereira,Dimas Sacristán Pallarès,2025-03-26,Cancelado,79725.6,3986.28,Accesorios
+Román Gómez,Audífonos,4013.77,3,Manizales,Hugo Requena Delgado,2024-10-11,Pendiente,12041.31,602.07,Accesorios
+Javier Reina Ramis,Impresora,4139.48,12,Cali,Miguela Gascón Giner,2025-06-22,Pendiente,49673.76,2483.69,Oficina
+Ildefonso de Jordán,Impresora,4692.8,15,Barranquilla,Calista Sanjuan Lucena,2024-11-30,Cancelado,70392.0,3519.6,Oficina
+Germán Barbero-Bilbao,Laptop,2316.3,20,Barranquilla,Jose Piñol Tamarit,2025-04-14,Pendiente,46326.0,2316.3,Tecnología
+Esteban de Farré,Celular,771.21,14,Barranquilla,Guiomar Bayón Hernández,2025-03-12,Cerrado,10796.94,539.85,Tecnología
+Alejo Garrido Garcés,Tablet,2688.01,14,Barranquilla,Tomasa Canals-Peral,2024-12-03,Cancelado,37632.14,1881.61,Tecnología
+Teresita Pastor Arribas,Impresora,3504.14,18,Medellín,Mayte Prieto-Beltrán,2024-12-23,Cerrado,63074.52,3153.73,Oficina
+Feliciana Fuentes Lago,Teclado,2218.38,12,Pereira,Berto Maximino Mas Gracia,2024-11-28,Cancelado,26620.56,1331.03,Accesorios
+Paco Grande,Tablet,2470.76,12,Cali,Ligia Estevez,2025-07-16,Cerrado,29649.12,1482.46,Tecnología
+Francisco Javier Gual Ramirez,Monitor,3021.82,20,Cali,Adela Pascuala Jódar Rosselló,2024-12-08,Cancelado,60436.4,3021.82,Tecnología
+Juanita Elías Montserrat,Audífonos,2710.19,20,Bogotá,Sarita de Gallego,2024-09-30,Cancelado,54203.8,2710.19,Accesorios
+Amílcar Matías Iborra Neira,Impresora,1189.97,7,Bucaramanga,Magdalena Rosado Luz,2024-12-04,Cerrado,8329.79,416.49,Oficina
+Fabio Diaz Molina,Laptop,200.97,11,Pereira,Adrián Montalbán Manrique,2024-12-17,Pendiente,2210.67,110.53,Tecnología
+Andrea Clara Castillo Abella,Laptop,3902.23,14,Medellín,Fidel Merino Moraleda,2025-05-26,Cancelado,54631.22,2731.56,Tecnología
+Jose Angel de Tomé,Laptop,1858.29,18,Bogotá,Balduino Valls,2025-07-17,Cerrado,33449.22,1672.46,Tecnología
+Isabela Oller Barrena,Teclado,103.59,6,Cartagena,Camila Somoza Esteban,2025-07-24,Pendiente,621.54,31.08,Accesorios
+Marita Pozuelo Jordá,Impresora,3885.18,16,Pereira,Jose Madrigal Vigil,2024-11-12,Cerrado,62162.88,3108.14,Oficina
+Herberto Rojas Ripoll,Mouse,196.81,1,Medellín,Onofre Alvarez Tapia,2025-02-23,Cancelado,196.81,9.84,Accesorios
+Leonardo Baró Berrocal,Mouse,2927.39,17,Bucaramanga,Tito Alcántara Mur,2025-07-03,Pendiente,49765.63,2488.28,Accesorios
+Noa Alba Cobos,Mouse,3250.32,13,Pereira,Espiridión Cañizares Rivera,2024-12-17,Cerrado,42254.16,2112.71,Accesorios
+Sebastian del Aguirre,Monitor,799.53,20,Medellín,Arturo Buendía Samper,2025-01-29,Cancelado,15990.6,799.53,Tecnología
+Adela Prada Olmo,Tablet,1236.51,9,Medellín,Cleto Reina Taboada,2024-12-04,Cancelado,11128.59,556.43,Tecnología
+Caridad Oliveras-Costa,Laptop,1731.78,17,Cali,Emigdio Carretero Quintanilla,2025-09-05,Cancelado,29440.26,1472.01,Tecnología
+Domitila de Blázquez,Impresora,4246.69,16,Cartagena,Ruperta Miralles Tejero,2025-02-28,Cancelado,67947.04,3397.35,Oficina
+Gisela Carlos Beltran,Impresora,4431.57,15,Medellín,Constanza Cañete Osorio,2024-11-26,Pendiente,66473.55,3323.68,Oficina
+Julio Fabregat Matas,Celular,227.7,2,Pereira,Olivia Novoa Lerma,2024-11-01,Pendiente,455.4,22.77,Tecnología
+Vito Alberola Villaverde,Teclado,344.64,14,Manizales,Eric Jose Carlos Carnero Vázquez,2025-05-28,Cerrado,4824.96,241.25,Accesorios
+Valeria Figuerola Atienza,Laptop,3322.79,18,Bogotá,Renato Rosselló-Boix,2025-08-29,Cancelado,59810.22,2990.51,Tecnología
+Brígida Marquez Velasco,Teclado,4452.19,1,Bucaramanga,Alma Álamo Recio,2025-02-24,Cerrado,4452.19,222.61,Accesorios
+Isabel Amorós Carbonell,Audífonos,3588.29,17,Barranquilla,Modesto Amador Baeza,2025-07-11,Cancelado,61000.93,3050.05,Accesorios
+Leandra del Galvez,Impresora,3633.25,12,Bogotá,Gabriela Mata Vilaplana,2025-04-15,Cancelado,43599.0,2179.95,Oficina
+Bonifacio Alvarado Catalán,Audífonos,3497.49,8,Cartagena,Pablo Echevarría Palau,2025-08-12,Cerrado,27979.92,1399.0,Accesorios
+Julio Darío Cuéllar Tudela,Tablet,3229.99,9,Manizales,Amancio Marti-Carranza,2025-02-02,Cancelado,29069.91,1453.5,Tecnología
+Gertrudis de Arnal,Celular,4155.5,3,Cartagena,Jordi Tejera Becerra,2025-05-03,Pendiente,12466.5,623.33,Tecnología
+Pío Alcolea Vila,Mouse,401.33,11,Medellín,Chelo Pintor Villena,2024-10-04,Cerrado,4414.63,220.73,Accesorios
+Benito Moll Arana,Impresora,509.07,18,Pereira,Rafael Boix Guerra,2024-11-14,Cancelado,9163.26,458.16,Oficina
+Albino Quintanilla Vives,Impresora,4376.33,17,Medellín,Juanita Crespi-España,2025-01-16,Pendiente,74397.61,3719.88,Oficina
+Wilfredo Amílcar Franch Contreras,Teclado,3292.39,9,Barranquilla,Silvio Uriarte-Arregui,2025-05-03,Cerrado,29631.51,1481.58,Accesorios
+Guadalupe Roldan Guerra,Celular,3166.78,16,Bogotá,Héctor Casal Asenjo,2025-02-10,Cerrado,50668.48,2533.42,Tecnología
+Sancho Abril Camacho,Laptop,132.09,11,Manizales,Tiburcio Leonel Feijoo Posada,2025-02-18,Cancelado,1452.99,72.65,Tecnología
+Elisa Ballesteros Alvarez,Impresora,2082.83,8,Cali,Leonardo Ariño Vicente,2024-10-13,Cancelado,16662.64,833.13,Oficina
+Joel del Escobar,Laptop,1005.89,12,Barranquilla,Carlito Ballesteros Coll,2025-04-24,Cerrado,12070.68,603.53,Tecnología
+Jeremías Benito Alonso,Impresora,2532.32,18,Cali,Elpidio Saavedra Cerdá,2025-07-20,Cancelado,45581.76,2279.09,Oficina
+Francisco Javier Reguera Valencia,Monitor,3758.72,9,Cali,Teodosio Mur Cabañas,2025-08-14,Pendiente,33828.48,1691.42,Tecnología
+Ricarda Posada Cerdá,Celular,2404.81,13,Cali,Augusto Madrid,2024-10-14,Cerrado,31262.53,1563.13,Tecnología
+Omar Bayón Seco,Laptop,699.88,17,Pereira,Mateo del Patiño,2024-10-31,Pendiente,11897.96,594.9,Tecnología
+Epifanio Otero,Teclado,3606.91,3,Bucaramanga,Adalberto Larrañaga-Iborra,2024-12-11,Pendiente,10820.73,541.04,Accesorios
+Amalia Tolosa Girón,Celular,4003.24,3,Cartagena,Berta Zabaleta Salmerón,2025-05-21,Cerrado,12009.72,600.49,Tecnología
+Gabriel de Torrijos,Celular,4143.12,5,Bucaramanga,Nazario Checa Querol,2024-11-18,Pendiente,20715.6,1035.78,Tecnología
+Concha Torrijos Diaz,Tablet,2642.07,10,Bogotá,Jerónimo Maximino Zabaleta Juárez,2025-09-20,Cancelado,26420.7,1321.04,Tecnología
+Rosaura Pardo Cañas,Celular,998.27,14,Manizales,Elena Iglesias Lobato,2025-06-06,Cerrado,13975.78,698.79,Tecnología
+Carmelo Palomar Escamilla,Mouse,4405.52,13,Bogotá,Juliana Botella Mate,2024-12-14,Pendiente,57271.76,2863.59,Accesorios
+Micaela Yéssica Becerra Vall,Teclado,3591.84,14,Medellín,Fabiana Amores Gomila,2024-11-30,Cancelado,50285.76,2514.29,Accesorios
+Ofelia Torrens Terrón,Tablet,2432.26,10,Cali,Eli María Luisa Barba Lluch,2025-08-17,Pendiente,24322.6,1216.13,Tecnología
+Norberto Julio César Pujol Maza,Teclado,964.57,9,Medellín,Primitiva de Acero,2025-03-08,Cancelado,8681.13,434.06,Accesorios
+Amado Martín Egea,Teclado,1112.29,18,Manizales,Palmira Paredes Mateu,2025-08-12,Cancelado,20021.22,1001.06,Accesorios
+Inmaculada Oliveras Llorens,Celular,4494.11,2,Cali,Cándida Goñi Morán,2024-12-27,Cancelado,8988.22,449.41,Tecnología
+Jovita Escalona,Tablet,3789.72,17,Bogotá,Josefa Mariño Alba,2025-04-23,Pendiente,64425.24,3221.26,Tecnología
+Olimpia Sanmiguel-Seguí,Mouse,3034.91,7,Manizales,Hernán Barros Ruiz,2025-06-22,Cerrado,21244.37,1062.22,Accesorios
+Manuel Olmo Paniagua,Impresora,1918.97,9,Pereira,Rafa de Morante,2025-04-04,Cancelado,17270.73,863.54,Oficina
+Fermín Arana Hierro,Laptop,3261.3,19,Cartagena,Bárbara Pombo Guijarro,2025-07-21,Cancelado,61964.7,3098.24,Tecnología
+Ema Roxana Hurtado Bertrán,Celular,2978.39,3,Medellín,Florentina Aurelia Azcona Huguet,2025-06-05,Cancelado,8935.17,446.76,Tecnología
+José Esperanza Gargallo Manzano,Laptop,2859.76,11,Cartagena,Rosario Castell,2025-05-08,Cancelado,31457.36,1572.87,Tecnología
+Diana del Bernal,Celular,4632.5,8,Pereira,Teodora Amor Amaya,2025-01-05,Cerrado,37060.0,1853.0,Tecnología
+Lucía Larrañaga Vargas,Impresora,1901.65,7,Cali,Flavio Cáceres Agudo,2024-12-13,Cancelado,13311.55,665.58,Oficina
+Genoveva del Duran,Audífonos,3795.29,18,Cali,Francisco del Fábregas,2025-08-04,Pendiente,68315.22,3415.76,Accesorios
+Octavio Alfonso Quintanilla Villalobos,Audífonos,4373.65,8,Cartagena,Eladio Leopoldo Rivera Jara,2024-09-23,Pendiente,34989.2,1749.46,Accesorios
+Baldomero Rovira Tejedor,Celular,2292.43,20,Bucaramanga,Chus Gabaldón Manuel,2025-06-09,Cerrado,45848.6,2292.43,Tecnología
+Jose Manuel González Artigas,Audífonos,872.95,11,Barranquilla,María Fernanda Castillo Mendoza,2025-01-04,Cancelado,9602.45,480.12,Accesorios
+Horacio Toledo,Laptop,2185.91,3,Pereira,Flavia Marcos Nicolau,2024-11-20,Cancelado,6557.73,327.89,Tecnología
+Vilma Bellido Marín,Mouse,4286.54,16,Barranquilla,Godofredo Nogueira-Barrios,2024-10-08,Cancelado,68584.64,3429.23,Accesorios
+Gala Barrio Barón,Tablet,990.57,9,Barranquilla,Augusto Sarabia Goicoechea,2024-10-05,Pendiente,8915.13,445.76,Tecnología
+Merche Sabater Rincón,Celular,1237.47,9,Medellín,Eligio Pozo-Prat,2025-08-26,Pendiente,11137.23,556.86,Tecnología
+Claudio Maestre,Impresora,1444.74,7,Pereira,Lorenzo Cepeda,2024-09-30,Cerrado,10113.18,505.66,Oficina
+Marcela de Lara,Audífonos,169.9,19,Barranquilla,Nadia Collado Guzmán,2025-02-25,Pendiente,3228.1,161.41,Accesorios
+Benigno del Barrios,Celular,1476.01,4,Barranquilla,Narciso Molina Blanes,2025-07-15,Cerrado,5904.04,295.2,Tecnología
+Montserrat Arroyo Donaire,Impresora,4750.56,5,Cali,Mar Santiago Peña,2025-06-09,Cancelado,23752.8,1187.64,Oficina
+Apolinar Quintana Luque,Tablet,4028.86,1,Bucaramanga,Albino Saldaña Aznar,2025-08-02,Pendiente,4028.86,201.44,Tecnología
+Diana de Campoy,Teclado,3538.86,7,Medellín,Heliodoro Ramos Vega,2025-03-08,Pendiente,24772.02,1238.6,Accesorios
+Graciana Solana-Zamora,Laptop,3902.63,14,Cali,Elisabet Martí Galván,2025-01-30,Pendiente,54636.82,2731.84,Tecnología
+Vidal Rosales Zapata,Teclado,169.0,2,Cartagena,Sabina Ayuso Doménech,2025-03-02,Pendiente,338.0,16.9,Accesorios
+Faustino Escolano Bernal,Mouse,4113.24,15,Manizales,Maximino Morell Valenzuela,2024-10-14,Cerrado,61698.6,3084.93,Accesorios
+Francisco Jose del Ricart,Impresora,201.38,12,Medellín,Sarita de Bautista,2025-01-25,Cancelado,2416.56,120.83,Oficina
+Ariel Raúl Chamorro Calleja,Teclado,425.54,3,Cali,Priscila Peñas Cid,2025-02-05,Pendiente,1276.62,63.83,Accesorios
+Tristán Chico-Calvo,Impresora,345.8,12,Cali,Anna Cerro Suarez,2025-09-11,Pendiente,4149.6,207.48,Oficina
+Gonzalo Díaz Nadal,Impresora,3212.52,18,Bogotá,Celia Zurita Solsona,2025-01-24,Cerrado,57825.36,2891.27,Oficina
+Leocadia Malo Barrena,Teclado,1455.14,8,Barranquilla,Candela Vilalta España,2025-03-18,Cancelado,11641.12,582.06,Accesorios
+Marc Ruiz Osuna,Impresora,4230.24,12,Barranquilla,Abilio Hermenegildo Cabañas Villaverde,2025-07-26,Cerrado,50762.88,2538.14,Oficina
+Herberto Artigas Guitart,Tablet,4395.0,14,Manizales,Evangelina Téllez-Luque,2025-08-13,Pendiente,61530.0,3076.5,Tecnología
+Quique Campoy Arnal,Teclado,1988.3,10,Medellín,Bernarda Ortuño Granados,2025-06-16,Cerrado,19883.0,994.15,Accesorios
+Ángel Sanjuan Izaguirre,Audífonos,3455.69,6,Pereira,Carolina de Gálvez,2025-08-26,Pendiente,20734.14,1036.71,Accesorios
+Carmina Blanes Azcona,Audífonos,3221.58,19,Manizales,Marc Infante-Pedrero,2024-12-05,Pendiente,61210.02,3060.5,Accesorios
+Rogelio Guillen-Vilaplana,Impresora,483.47,4,Cartagena,Elvira Tudela Pina,2025-02-12,Cancelado,1933.88,96.69,Oficina
+Simón Martínez Requena,Celular,4594.26,11,Cali,Sandra del Carreras,2025-09-08,Cancelado,50536.86,2526.84,Tecnología
+Toribio Hierro,Impresora,1161.52,10,Bogotá,Delia Blanch Montaña,2025-03-18,Pendiente,11615.2,580.76,Oficina
+Amando Vigil Peiró,Laptop,4161.14,14,Cartagena,Pánfilo Valderrama Cerro,2024-11-30,Cancelado,58255.96,2912.8,Tecnología
+Darío Sancho-Tejedor,Monitor,2714.2,3,Bucaramanga,Antonia de Quiroga,2025-04-23,Cancelado,8142.6,407.13,Tecnología
+Jenaro Borja Diaz,Laptop,1298.45,3,Cali,Ágata Olmo Almansa,2024-11-29,Pendiente,3895.35,194.77,Tecnología
+Flora Manuela Paz Caro,Audífonos,4764.4,20,Bucaramanga,María Cristina Balaguer Manjón,2025-07-10,Cerrado,95288.0,4764.4,Accesorios
+Quique Montserrat Pizarro,Mouse,1862.96,5,Cartagena,Fernando Nando Pagès Iborra,2024-11-20,Pendiente,9314.8,465.74,Accesorios
+Jose Francisco Sarmiento Zapata,Tablet,2858.25,9,Bogotá,Pelayo Lara-Campillo,2025-08-24,Cerrado,25724.25,1286.21,Tecnología
+Marina Seguí Lastra,Mouse,241.05,9,Bucaramanga,Buenaventura del Romeu,2025-01-19,Cancelado,2169.45,108.47,Accesorios
+Abilio Hurtado Cámara,Impresora,2708.97,9,Pereira,Dalila Roig Cuervo,2025-06-15,Cerrado,24380.73,1219.04,Oficina
+Ale Lorena Mir Pascual,Laptop,4825.63,1,Medellín,Celia Anabel Ángel Díez,2025-05-28,Cancelado,4825.63,241.28,Tecnología
+Benito Oller Marín,Audífonos,798.07,1,Cartagena,Isidoro Vázquez Gutiérrez,2025-09-10,Pendiente,798.07,39.9,Accesorios
+Yaiza Rocío Tudela Vallés,Teclado,2283.18,12,Medellín,Mayte Priego Roldan,2024-11-30,Pendiente,27398.16,1369.91,Accesorios
+Toni de Sevillano,Audífonos,285.95,10,Cartagena,Amanda del Zapata,2025-05-01,Pendiente,2859.5,142.97,Accesorios
+Miguela del Figueroa,Laptop,3010.03,15,Cartagena,Reynaldo Godofredo Céspedes Abellán,2025-03-11,Cerrado,45150.45,2257.52,Tecnología
+María José Jimenez Bonilla,Monitor,2535.69,7,Pereira,Jordi Bernad,2024-10-19,Cancelado,17749.83,887.49,Tecnología
+Luís Tolosa Melero,Laptop,4376.0,16,Barranquilla,Apolinar Aragonés Calleja,2025-06-02,Cancelado,70016.0,3500.8,Tecnología
+Blas Garzón,Laptop,4348.91,2,Medellín,Raquel Carro,2025-05-27,Cancelado,8697.82,434.89,Tecnología
+Macarena Aramburu,Impresora,967.58,11,Cali,Roque Rubio-Alsina,2025-05-17,Cancelado,10643.38,532.17,Oficina
+Lucila Rincón-Barrera,Teclado,2594.01,4,Cartagena,Eutimio Ramírez,2024-10-10,Cerrado,10376.04,518.8,Accesorios
+Eligio de Aguado,Monitor,4077.88,1,Medellín,Celso Uría Calatayud,2025-04-17,Cancelado,4077.88,203.89,Tecnología
+Timoteo del Álamo,Mouse,4555.73,6,Pereira,Jose Manuel Castell Mancebo,2025-04-15,Pendiente,27334.38,1366.72,Accesorios
+Luis Miguel Aller Lasa,Impresora,274.11,9,Bogotá,Jerónimo Huerta-Andres,2025-07-10,Pendiente,2466.99,123.35,Oficina
+Alfonso Sanabria-Bauzà,Laptop,4905.47,18,Manizales,Adrián Luís Pelayo Contreras,2025-07-02,Pendiente,88298.46,4414.92,Tecnología
+Ceferino Corominas Espinosa,Mouse,3012.68,14,Barranquilla,Marcelino Torrent Garriga,2025-04-14,Pendiente,42177.52,2108.88,Accesorios
+Leopoldo Iriarte Cortes,Mouse,3087.23,15,Bucaramanga,Lourdes Hervás Cueto,2025-08-06,Cerrado,46308.45,2315.42,Accesorios
+Eliseo de Valle,Laptop,4026.4,5,Bucaramanga,Alondra Beltran Peláez,2025-05-21,Cerrado,20132.0,1006.6,Tecnología
+Elisa Frías Giménez,Mouse,3097.24,16,Medellín,Luisina Alsina Gallart,2024-12-07,Pendiente,49555.84,2477.79,Accesorios
+Blanca Puig Meléndez,Teclado,1667.97,15,Bogotá,Timoteo Cañellas Serna,2025-01-08,Cerrado,25019.55,1250.98,Accesorios
+Josep Pedrosa,Tablet,704.2,9,Cartagena,Ariadna Bello Villar,2025-02-16,Cancelado,6337.8,316.89,Tecnología
+Primitivo Borja Sotelo,Audífonos,1060.01,7,Medellín,Mamen Maricruz Rodríguez Castillo,2025-09-23,Pendiente,7420.07,371.0,Accesorios
+Hector Armando Fuertes Uriarte,Impresora,4843.52,7,Bogotá,Xavier Sanjuan Bertrán,2025-07-20,Cerrado,33904.64,1695.23,Oficina
+Dafne del Sanabria,Teclado,2120.79,5,Cartagena,Anastasio Cuéllar Canals,2025-09-22,Cancelado,10603.95,530.2,Accesorios
+Elisa Martí-Heredia,Teclado,2636.08,9,Bucaramanga,Piedad Hervás-Jerez,2025-07-23,Cerrado,23724.72,1186.24,Accesorios
+América de Pallarès,Impresora,209.94,5,Cali,Francisca Nebot Alcázar,2025-01-29,Pendiente,1049.7,52.49,Oficina
+Marita Rodríguez Cerdá,Impresora,2430.51,12,Cartagena,Daniel Bermudez Barrera,2024-11-10,Pendiente,29166.12,1458.31,Oficina
+Sandalio Porras Nicolás,Audífonos,4224.35,4,Cartagena,Belen Ortuño Castellanos,2025-02-05,Cancelado,16897.4,844.87,Accesorios
+Adolfo Fonseca Fabregat,Celular,1173.32,10,Barranquilla,Valeria Barrena,2025-03-27,Cancelado,11733.2,586.66,Tecnología
+Gabriela Canales Benito,Audífonos,1186.75,20,Manizales,Armando Macias Carrera,2025-06-01,Cerrado,23735.0,1186.75,Accesorios
+Inocencio Galindo Sainz,Laptop,1250.76,2,Manizales,Leire Giralt,2025-08-24,Cerrado,2501.52,125.08,Tecnología
+Jose Ignacio Cepeda Muro,Mouse,4430.95,5,Medellín,Nicodemo del Trujillo,2025-08-05,Cerrado,22154.75,1107.74,Accesorios
+Eutimio Pintor Godoy,Audífonos,3188.11,10,Pereira,Trinidad Jaén Ochoa,2025-06-21,Cerrado,31881.1,1594.06,Accesorios
+Gerardo Alfaro Morata,Impresora,226.71,14,Bogotá,Roberta Agustín,2025-05-17,Pendiente,3173.94,158.7,Oficina
+Camila Río Campo,Monitor,1211.71,3,Medellín,Dani Juan Sainz,2025-09-15,Cerrado,3635.13,181.76,Tecnología
+Pili Morante Arjona,Mouse,3908.72,2,Cali,Plácido Cisneros Artigas,2025-04-24,Cancelado,7817.44,390.87,Accesorios
+Graciela Perla Guerra Galán,Monitor,1667.48,18,Medellín,Albert Torres Mayoral,2024-11-30,Pendiente,30014.64,1500.73,Tecnología
+Leonardo León Torrecilla Mata,Mouse,2754.73,9,Cartagena,Anita Sans Roma,2025-03-20,Cerrado,24792.57,1239.63,Accesorios
+Toribio Morán Torrecilla,Monitor,3209.39,18,Cartagena,José Ángel del Sala,2025-04-05,Pendiente,57769.02,2888.45,Tecnología
+Maribel Pintor Heras,Laptop,1758.22,17,Manizales,Maximiliano Benavides,2025-03-28,Cancelado,29889.74,1494.49,Tecnología
+Olegario Acosta Donoso,Impresora,148.95,11,Pereira,Sosimo Gallart-Losada,2025-09-07,Cerrado,1638.45,81.92,Oficina
+Nicolás de Diego,Celular,3236.66,9,Cartagena,Rómulo Vigil Miranda,2024-11-01,Cancelado,29129.94,1456.5,Tecnología
+Nayara Buendía-Bernad,Audífonos,3308.97,3,Cali,Azucena Armengol Ferrán,2025-03-02,Cerrado,9926.91,496.35,Accesorios
+Carmina de Simó,Monitor,909.9,19,Bogotá,Bernardo Rivero Montes,2025-03-03,Cerrado,17288.1,864.4,Tecnología
+Cloe Mata,Monitor,1084.03,14,Barranquilla,Javiera Reguera Cornejo,2025-04-05,Pendiente,15176.42,758.82,Tecnología
+Loida Lillo,Monitor,2893.76,9,Bucaramanga,Casemiro Velasco Solé,2025-09-12,Pendiente,26043.84,1302.19,Tecnología
+Concha Burgos Alegria,Laptop,2171.94,13,Bogotá,Nilda Burgos Tenorio,2025-04-18,Cancelado,28235.22,1411.76,Tecnología
+Francisco Javier Cabeza-Ureña,Laptop,2670.48,3,Barranquilla,Fausto Tovar Bosch,2025-08-13,Cancelado,8011.44,400.57,Tecnología
+Patricia Calvet Peñalver,Audífonos,2109.59,18,Pereira,Leocadia Feliu Gallo,2024-10-22,Pendiente,37972.62,1898.63,Accesorios
+Fernanda Ríos Barberá,Impresora,4906.61,17,Cartagena,Aurora de Delgado,2024-12-13,Cancelado,83412.37,4170.62,Oficina
+Ofelia Ochoa Cobo,Monitor,4229.85,7,Manizales,Tomasa Barberá Villalba,2025-07-21,Pendiente,29608.95,1480.45,Tecnología
+Cecilia Ramírez-Ribes,Monitor,2090.41,6,Pereira,Bartolomé de Durán,2025-07-07,Cancelado,12542.46,627.12,Tecnología
+Manola Polo-Albero,Teclado,4750.21,5,Cartagena,Pascuala de Gaya,2025-05-25,Cerrado,23751.05,1187.55,Accesorios
+Bibiana Peláez-Roca,Laptop,3185.54,12,Cali,Aristides Verdú Fábregas,2025-06-28,Cancelado,38226.48,1911.32,Tecnología
+María Belén Leocadia Bermejo Bravo,Mouse,2105.89,13,Bucaramanga,María Ángeles del Aparicio,2025-05-09,Cerrado,27376.57,1368.83,Accesorios
+Heriberto Merino Ávila,Laptop,3015.14,14,Cartagena,Leticia Tolosa,2025-06-06,Cerrado,42211.96,2110.6,Tecnología
+Manu Agustín-Santamaría,Celular,2448.59,4,Cali,Viviana Dominguez Pomares,2025-03-09,Pendiente,9794.36,489.72,Tecnología
+Pascual del Losa,Impresora,2420.21,18,Cali,Felipe Alonso Solé Fernández,2025-06-02,Pendiente,43563.78,2178.19,Oficina
+Fausto Bolaños Villena,Teclado,3571.03,15,Bogotá,Lisandro Cortés Castelló,2025-05-23,Pendiente,53565.45,2678.27,Accesorios
+Rico Sanabria Ortega,Teclado,1965.47,8,Barranquilla,Tiburcio Pablo Sales,2024-12-01,Cancelado,15723.76,786.19,Accesorios
+Florencio Capdevila Pavón,Audífonos,3627.87,19,Cartagena,Manuelita Teófila Chacón Luz,2025-07-12,Cerrado,68929.53,3446.48,Accesorios
+Juan Luis Reina Ariño,Teclado,3942.99,2,Medellín,Federico Jose Antonio Figuerola Pulido,2025-07-06,Cancelado,7885.98,394.3,Accesorios
+Rubén Gómez Cabrera,Monitor,2208.47,12,Pereira,Cecilia Riba Pallarès,2025-03-23,Cerrado,26501.64,1325.08,Tecnología
+Tania Camps Grau,Celular,4064.83,6,Manizales,Nicodemo Cervera Ribes,2025-03-19,Cancelado,24388.98,1219.45,Tecnología
+Armida Amat Arias,Monitor,3246.54,4,Cali,Salud Graciela Bermúdez Huerta,2025-05-23,Cancelado,12986.16,649.31,Tecnología
+Poncio Esteban Doménech,Impresora,4031.64,18,Cali,Emelina Bernarda Cepeda Mendez,2025-07-04,Cerrado,72569.52,3628.48,Oficina
+Victorino Mulet Cabezas,Impresora,4450.01,2,Manizales,Carlito Morcillo,2024-09-30,Cerrado,8900.02,445.0,Oficina
+Amor Calvo Sierra,Mouse,2379.23,8,Bucaramanga,Lucas de Pont,2025-07-30,Pendiente,19033.84,951.69,Accesorios
+Olga Rosenda Briones Bayón,Celular,1063.42,17,Barranquilla,Chucho Amaro Cid Palmer,2025-01-23,Cerrado,18078.14,903.91,Tecnología
+Baldomero Barceló Alegre,Audífonos,4192.88,7,Bucaramanga,Asdrubal Arce Hierro,2025-04-02,Cerrado,29350.16,1467.51,Accesorios
+Elvira Cabeza Lobo,Monitor,1639.59,13,Manizales,Efraín Iglesias Castrillo,2025-05-25,Cerrado,21314.67,1065.73,Tecnología
+Herminio Marquez Puerta,Mouse,3965.53,18,Bucaramanga,Victoriano Talavera Sebastián,2024-10-12,Cerrado,71379.54,3568.98,Accesorios
+Manuelita Lola Mata Múñiz,Celular,4708.75,1,Manizales,Pepe Pujol Abellán,2025-08-30,Cerrado,4708.75,235.44,Tecnología
+Reyes Pedrero-Cabello,Mouse,3030.06,9,Bucaramanga,Cecilio Barrios,2025-05-13,Cerrado,27270.54,1363.53,Accesorios
+Hipólito Luís,Monitor,653.0,16,Cartagena,Adelina Elías Cuervo,2025-06-03,Cancelado,10448.0,522.4,Tecnología
+Galo Alemany Conde,Celular,4471.32,19,Manizales,Judith Escribano Ramón,2025-06-02,Cerrado,84955.08,4247.75,Tecnología
+Charo Simó Franco,Teclado,2111.64,10,Pereira,Calisto del Santamaria,2025-03-29,Cerrado,21116.4,1055.82,Accesorios
+Petrona Tormo Orozco,Teclado,108.48,9,Cali,Julio Severo Burgos Bautista,2024-10-18,Pendiente,976.32,48.82,Accesorios
+Carlos Ruano,Laptop,3613.88,17,Cali,Mario Pereira Barrera,2025-07-15,Pendiente,61435.96,3071.8,Tecnología
+Gabriela Cañizares Mateu,Impresora,790.07,17,Bogotá,Sol Colomer-Estevez,2025-07-29,Cancelado,13431.19,671.56,Oficina
+Porfirio Cerezo Carvajal,Monitor,3368.19,10,Manizales,Victoria Ocaña Pi,2025-05-12,Pendiente,33681.9,1684.1,Tecnología
+Candelaria Gomis,Impresora,4994.87,14,Barranquilla,Mireia Verdú,2025-04-05,Pendiente,69928.18,3496.41,Oficina
+Isaura Arnaiz Arnal,Tablet,1080.13,16,Cali,Segismundo Francisco Cózar,2025-07-03,Pendiente,17282.08,864.1,Tecnología
+Aura Sevilla,Mouse,1005.58,3,Bucaramanga,Ernesto Fortunato Mosquera Otero,2025-05-25,Cancelado,3016.74,150.84,Accesorios
+Elisa Feijoo Tejada,Laptop,2516.19,16,Bucaramanga,Goyo Boix-Martin,2025-03-23,Cancelado,40259.04,2012.95,Tecnología
+Feliciana Pol Expósito,Tablet,301.73,18,Medellín,Nicodemo del Carrasco,2025-06-09,Cancelado,5431.14,271.56,Tecnología
+Aarón Luque,Monitor,3264.43,4,Medellín,Virginia Tania Ríos Marquez,2025-01-17,Cancelado,13057.72,652.89,Tecnología
+Amelia Milla,Laptop,2869.73,11,Pereira,Lucio Luz,2025-01-22,Cancelado,31567.03,1578.35,Tecnología
+Ariadna Canales Caballero,Celular,4811.5,4,Cali,Bienvenida Luís Rico,2025-08-30,Cerrado,19246.0,962.3,Tecnología
+Clementina Salinas Uribe,Tablet,2523.26,18,Pereira,Febe Sacristán Reyes,2025-02-21,Cancelado,45418.68,2270.93,Tecnología
+Berta Haro Benítez,Mouse,1178.62,7,Medellín,María del Aramburu,2025-02-19,Pendiente,8250.34,412.52,Accesorios
+Isaac Tejera Campo,Mouse,829.84,8,Medellín,Cornelio Virgilio Checa Pinilla,2025-06-28,Cancelado,6638.72,331.94,Accesorios
+Purificación de Matas,Monitor,2241.01,7,Bucaramanga,Juanito Escobar,2025-09-20,Cancelado,15687.07,784.35,Tecnología
+Francisco Javier Cardona Losa,Monitor,287.4,15,Pereira,Adora Frías-Mendoza,2025-06-13,Cancelado,4311.0,215.55,Tecnología
+Obdulia Gisbert Planas,Tablet,3566.26,14,Pereira,Palmira Ferrándiz Crespo,2025-01-30,Pendiente,49927.64,2496.38,Tecnología
+Abril Rueda Pulido,Laptop,4996.13,14,Cali,Lorena Delgado-Mulet,2025-09-18,Cancelado,69945.82,3497.29,Tecnología
+Cándida Ribera,Tablet,1198.72,5,Cali,Calixta Sala Anaya,2025-03-25,Pendiente,5993.6,299.68,Tecnología
+Aurelia del Plaza,Celular,1084.3,11,Cali,Eliseo Francisco Jose Pulido Prieto,2025-01-16,Pendiente,11927.3,596.37,Tecnología
+Aránzazu Borrás Pastor,Impresora,3575.78,20,Cartagena,Chucho Salazar Barros,2025-01-15,Cancelado,71515.6,3575.78,Oficina
+Asdrubal Arribas Diaz,Audífonos,4486.47,9,Bogotá,Lucio Almazán,2025-05-20,Cerrado,40378.23,2018.91,Accesorios
+Pío Sala Farré,Monitor,3084.24,20,Medellín,Armando de Acedo,2024-09-27,Cerrado,61684.8,3084.24,Tecnología
+Griselda Gálvez Solera,Tablet,4943.11,1,Bucaramanga,Dorotea Armengol Peinado,2025-04-26,Cancelado,4943.11,247.16,Tecnología
+Atilio Malo Miró,Impresora,2886.12,8,Barranquilla,Almudena Eva María Fiol Arnau,2025-05-24,Cerrado,23088.96,1154.45,Oficina
+Vasco Marqués,Celular,3706.7,16,Medellín,Manuela Santana Fiol,2025-08-04,Pendiente,59307.2,2965.36,Tecnología
+Valentín Español Paz,Laptop,3950.8,11,Cali,Norberto Roma-Expósito,2025-06-07,Cerrado,43458.8,2172.94,Tecnología
+Severino Calzada Zabala,Tablet,707.43,15,Barranquilla,Maricela Fuentes-Garrido,2025-03-31,Pendiente,10611.45,530.57,Tecnología
+Josefa Aránzazu Campos Quevedo,Audífonos,2493.36,4,Cali,Jaime Izaguirre Prada,2025-05-10,Cancelado,9973.44,498.67,Accesorios
+Pelayo Mármol Calzada,Impresora,1235.19,19,Manizales,América Castellanos Páez,2025-02-22,Pendiente,23468.61,1173.43,Oficina
+Inés Cantero Nicolau,Mouse,3210.14,4,Cartagena,Pepe Atienza,2025-09-15,Cancelado,12840.56,642.03,Accesorios
+Paulina Alarcón Roselló,Audífonos,3044.15,11,Bogotá,Casemiro Jose Ramón Vicente Ballesteros,2025-03-26,Cerrado,33485.65,1674.28,Accesorios
+Magdalena Galan Viña,Celular,1183.82,14,Cali,Águeda Hoyos Sarabia,2025-08-15,Cancelado,16573.48,828.67,Tecnología
+Ruy Gascón Muñoz,Celular,2672.6,1,Bogotá,Roxana de Carrillo,2025-02-19,Pendiente,2672.6,133.63,Tecnología
+Guiomar Godoy Rivas,Mouse,663.94,4,Cartagena,Benita del Paz,2025-01-25,Pendiente,2655.76,132.79,Accesorios
+Eloy Granados Porras,Impresora,3761.7,4,Cali,Conrado Palacios Pedrero,2025-01-08,Cancelado,15046.8,752.34,Oficina
+Olga Romeu Milla,Audífonos,1584.73,14,Pereira,Olegario Jorge Medina Bárcena,2025-07-11,Pendiente,22186.22,1109.31,Accesorios
+Angelina Alarcón Barberá,Celular,2455.6,2,Bogotá,Jose Ignacio Peña Santiago,2024-11-08,Cerrado,4911.2,245.56,Tecnología
+Eutimio Vigil Martínez,Teclado,4575.06,2,Manizales,Vicente Carro-Vilalta,2024-11-16,Pendiente,9150.12,457.51,Accesorios
+Valentina Bueno-Aroca,Audífonos,195.97,1,Bucaramanga,Manola de Velázquez,2025-01-21,Cancelado,195.97,9.8,Accesorios
+Clementina Alberola-Boix,Laptop,2080.91,18,Pereira,Leticia Sotelo Hervás,2025-03-21,Cancelado,37456.38,1872.82,Tecnología
+Leonel Saez Barrio,Celular,3612.74,6,Bogotá,Augusto Albero-Uriarte,2024-12-02,Pendiente,21676.44,1083.82,Tecnología
+Cruz de Arnaiz,Mouse,129.57,18,Cartagena,Ciriaco Bustos Marcos,2024-10-10,Cerrado,2332.26,116.61,Accesorios
+Socorro Pujadas Duarte,Audífonos,2114.56,15,Manizales,Susana Carvajal Salvà,2025-06-10,Cancelado,31718.4,1585.92,Accesorios
+Amaya Trillo Arjona,Teclado,1680.86,8,Cartagena,Rodrigo Lopez Guillen,2025-09-16,Cerrado,13446.88,672.34,Accesorios
+Vicente Peña-Jordán,Mouse,2818.17,18,Cali,Leonardo Bustamante,2025-01-25,Cerrado,50727.06,2536.35,Accesorios
+René Baños Vicente,Teclado,1577.1,1,Manizales,Chema Robledo Arnal,2024-09-28,Cerrado,1577.1,78.86,Accesorios
+Abilio Segismundo Uriarte Paz,Teclado,2184.67,2,Medellín,Martín Villaverde Huertas,2025-01-17,Cancelado,4369.34,218.47,Accesorios
+Augusto del Acero,Laptop,2901.54,14,Cartagena,Marcial Pozuelo Asenjo,2025-07-07,Cerrado,40621.56,2031.08,Tecnología
+Jimena Gisbert Rivero,Celular,366.71,13,Manizales,Jennifer de Hoz,2025-09-01,Pendiente,4767.23,238.36,Tecnología
+Guillermo Rozas Miranda,Celular,3392.87,11,Barranquilla,Abril Lledó Chacón,2025-04-04,Cerrado,37321.57,1866.08,Tecnología
+Martín Ramos Gelabert,Impresora,4405.75,20,Bucaramanga,Plinio Mateo-Tejedor,2024-11-18,Cerrado,88115.0,4405.75,Oficina
+Feliciana del Miró,Tablet,2310.4,13,Pereira,Elvira Arévalo Lumbreras,2025-08-07,Cancelado,30035.2,1501.76,Tecnología
+Julio Barriga Gomila,Monitor,1781.12,6,Bogotá,Carmen Paca Rueda Mendizábal,2024-10-17,Cancelado,10686.72,534.34,Tecnología
+Ani Múñiz Dominguez,Impresora,901.29,4,Manizales,Ruth Anguita,2024-11-23,Cerrado,3605.16,180.26,Oficina
+Jose Angel Criado Aznar,Audífonos,3143.71,12,Bucaramanga,Alba Sarmiento Perez,2024-11-15,Cerrado,37724.52,1886.23,Accesorios
+Dimas Jose Luis Roldán Palmer,Teclado,373.14,5,Pereira,Victor Millán Artigas,2025-05-15,Cerrado,1865.7,93.29,Accesorios
+Adrián Oliver,Teclado,2606.38,13,Medellín,Daniel Chaparro,2025-05-14,Cerrado,33882.94,1694.15,Accesorios
+Apolonia del García,Tablet,4897.35,18,Barranquilla,Diego del Paniagua,2025-07-05,Cerrado,88152.3,4407.62,Tecnología
+Albino del Marí,Tablet,190.01,9,Barranquilla,Edmundo Sureda Quiroga,2024-12-13,Cerrado,1710.09,85.5,Tecnología
+Gabriela Vallés Guzmán,Tablet,4577.27,12,Pereira,Belén Marqués Pons,2025-04-22,Cerrado,54927.24,2746.36,Tecnología
+León Mena,Laptop,1425.99,10,Manizales,Carlito Guitart Baró,2025-08-06,Cancelado,14259.9,713.0,Tecnología
+Belén de Ballesteros,Celular,4013.01,11,Cali,Constanza Quesada,2025-03-11,Cancelado,44143.11,2207.16,Tecnología
+Onofre Castellanos Patiño,Impresora,3351.73,1,Cartagena,Celestino Giralt-León,2025-08-29,Cerrado,3351.73,167.59,Oficina
+Amaya Anguita Guijarro,Mouse,4708.65,3,Cartagena,Vinicio Pallarès Hernández,2025-07-19,Cerrado,14125.95,706.3,Accesorios
+Ligia Otero-Jordán,Laptop,3847.59,7,Medellín,Bruno de Durán,2024-11-19,Cerrado,26933.13,1346.66,Tecnología
+Eligia Lasa Mulet,Impresora,1141.3,20,Bucaramanga,Rosalía de Montesinos,2024-09-23,Pendiente,22826.0,1141.3,Oficina
+Samuel de Adadia,Celular,2592.24,18,Bucaramanga,María Dolores Armida Cañellas Menendez,2024-11-07,Cancelado,46660.32,2333.02,Tecnología
+Natalio Fuentes Cal,Impresora,4812.97,13,Cartagena,Blas Morera Perez,2025-06-30,Cerrado,62568.61,3128.43,Oficina
+Juan Bautista Pascual Alfaro,Monitor,439.53,3,Cartagena,Edmundo Arregui-Teruel,2025-05-13,Pendiente,1318.59,65.93,Tecnología
+Clementina del Donaire,Teclado,895.27,8,Manizales,Mayte Aguiló-Ríos,2025-04-15,Pendiente,7162.16,358.11,Accesorios
+Begoña Alsina-Carranza,Audífonos,275.75,20,Pereira,Remigio del Llabrés,2025-05-18,Cerrado,5515.0,275.75,Accesorios
+Basilio Llano Crespo,Celular,3741.07,13,Bucaramanga,Elena Gordillo Montalbán,2025-04-30,Cerrado,48633.91,2431.7,Tecnología
+Azucena Carrillo Guzmán,Mouse,1848.25,7,Cartagena,Esperanza Martorell Iglesias,2025-05-27,Pendiente,12937.75,646.89,Accesorios
+Teodoro Cuéllar Ledesma,Impresora,4192.57,20,Bucaramanga,Eutropio Prieto,2025-06-26,Cancelado,83851.4,4192.57,Oficina
+Inocencio Rosales León,Teclado,1655.17,14,Manizales,Fátima Jiménez Lasa,2025-01-26,Pendiente,23172.38,1158.62,Accesorios
+Amalia Torrecilla-Mariño,Monitor,1784.98,12,Medellín,Eutimio Buenaventura Córdoba Villaverde,2024-10-02,Pendiente,21419.76,1070.99,Tecnología
+Marcial Calvet Guardia,Tablet,1789.46,9,Cali,Teodora Gema Prada Cueto,2025-09-09,Cerrado,16105.14,805.26,Tecnología
+Inés del Mayo,Tablet,1556.26,2,Medellín,Georgina Alemán Esteve,2024-10-23,Cerrado,3112.52,155.63,Tecnología
+Telmo Portero Chaves,Laptop,447.24,2,Barranquilla,Pilar Camino Ledesma,2024-11-07,Pendiente,894.48,44.72,Tecnología
+Alejo de Aller,Audífonos,3159.81,8,Medellín,Inocencio Blanes-Román,2025-01-31,Cancelado,25278.48,1263.92,Accesorios
+Ofelia Maza Quintanilla,Laptop,1175.47,3,Cartagena,Priscila del Baquero,2024-12-10,Pendiente,3526.41,176.32,Tecnología
+Augusto Onofre Badía Borrell,Celular,371.22,9,Cali,Nayara Domingo Bertrán,2025-08-16,Pendiente,3340.98,167.05,Tecnología
+Adelaida Marí,Monitor,2314.51,12,Bogotá,Eugenio del Nieto,2025-09-09,Cerrado,27774.12,1388.71,Tecnología
+Clemente Manjón Romero,Teclado,2003.35,6,Barranquilla,Alfonso Pou,2025-07-21,Cancelado,12020.1,601.0,Accesorios
+Pelayo del Suarez,Mouse,2870.51,9,Bogotá,Lupita Rius Calleja,2024-11-23,Cancelado,25834.59,1291.73,Accesorios
+Custodio Segarra Pou,Mouse,4629.43,17,Bogotá,Sebastian Amigó Castelló,2025-04-04,Cerrado,78700.31,3935.02,Accesorios
+Jenaro del Rebollo,Celular,2850.86,20,Barranquilla,Raimundo Pedraza,2025-04-21,Cancelado,57017.2,2850.86,Tecnología
+Javiera Maldonado Arcos,Monitor,4374.26,19,Barranquilla,Román Cobos Baena,2025-08-03,Pendiente,83110.94,4155.55,Tecnología
+Haydée Castelló-Agustí,Mouse,260.67,5,Cali,Alba del Ferrer,2025-01-30,Pendiente,1303.35,65.17,Accesorios
+Jose Antonio Zamora-Cerezo,Impresora,3878.99,4,Barranquilla,Blas Arco Alvarez,2024-11-21,Cerrado,15515.96,775.8,Oficina
+Fernando Sanz Lamas,Celular,4536.06,6,Bogotá,Bernarda Villegas Cabeza,2025-03-24,Cancelado,27216.36,1360.82,Tecnología
+Albert Buenaventura Azorin Sánchez,Mouse,3082.8,8,Bucaramanga,Gisela Mateu,2025-09-15,Cancelado,24662.4,1233.12,Accesorios
+Fortunata Mariño Rivero,Monitor,1315.88,18,Cartagena,Gala Duque Mateu,2025-01-07,Cerrado,23685.84,1184.29,Tecnología
+Pepe de Colom,Mouse,945.8,18,Medellín,Ruth Sevilla Arco,2024-10-14,Cancelado,17024.4,851.22,Accesorios
+Rebeca Font Bustamante,Impresora,2450.26,2,Cali,Gerónimo Nogués Pou,2025-04-11,Cerrado,4900.52,245.03,Oficina
+María Dolores Patiño Balaguer,Celular,580.63,7,Manizales,Andrea Cifuentes,2024-12-12,Cancelado,4064.41,203.22,Tecnología
+Reina del Lasa,Mouse,1643.41,12,Barranquilla,Elías Vasco Barral Silva,2024-11-25,Cerrado,19720.92,986.05,Accesorios
+Gerónimo Priego Chamorro,Laptop,1241.29,4,Medellín,José Bautista Borrego Carreño,2025-01-24,Cerrado,4965.16,248.26,Tecnología
+Gloria de Cortina,Laptop,2255.07,15,Bogotá,Elodia Muñoz Méndez,2024-12-16,Cerrado,33826.05,1691.3,Tecnología
+Mireia Coll-Jimenez,Celular,2961.6,10,Barranquilla,Jeremías Gastón Caro Prado,2025-03-13,Pendiente,29616.0,1480.8,Tecnología
+Ariel León Ortega,Teclado,1876.29,16,Barranquilla,Aitana Guardiola Gelabert,2024-09-27,Pendiente,30020.64,1501.03,Accesorios
+Pascual Gutiérrez Medina,Laptop,2685.27,7,Medellín,Otilia Martín Sacristán,2025-09-10,Cerrado,18796.89,939.84,Tecnología
+Matías Franco Rey,Teclado,1896.88,19,Barranquilla,Noé Severiano Garmendia Rozas,2025-09-04,Pendiente,36040.72,1802.04,Accesorios
+Nazaret Arnau Mena,Laptop,3366.7,5,Pereira,Felisa del Barrios,2024-11-04,Cancelado,16833.5,841.68,Tecnología
+Román Moll Yáñez,Celular,4662.86,10,Medellín,Bernardino Gras Benavides,2025-07-12,Cancelado,46628.6,2331.43,Tecnología
+Raimundo Dominguez Mir,Impresora,1481.62,8,Bucaramanga,Alma Maldonado Ferrández,2024-10-22,Pendiente,11852.96,592.65,Oficina
+Cristian Arrieta Salvador,Impresora,1542.47,20,Medellín,Eligia Zurita Jimenez,2025-04-04,Pendiente,30849.4,1542.47,Oficina
+Américo del Olivé,Audífonos,308.21,9,Pereira,Úrsula Amador Gual,2025-04-02,Pendiente,2773.89,138.69,Accesorios
+Rafa Simó Lasa,Impresora,4215.45,8,Medellín,Luís Quevedo Arnau,2025-09-21,Cerrado,33723.6,1686.18,Oficina
+María Cristina Donoso Valcárcel,Laptop,1158.0,11,Bucaramanga,Herberto Reyes Alemán,2024-09-28,Cerrado,12738.0,636.9,Tecnología
+Leandro Pastor Llopis,Teclado,1842.77,16,Pereira,Raquel Sarabia,2025-04-19,Cancelado,29484.32,1474.22,Accesorios
+Valerio Barón,Monitor,1019.03,1,Bucaramanga,Ruperta Roura Salvador,2025-05-24,Cerrado,1019.03,50.95,Tecnología
+Itziar Calderón,Monitor,2565.13,19,Manizales,Mar Herrero Sarabia,2024-11-29,Cancelado,48737.47,2436.87,Tecnología
+Pánfilo Corral Pablo,Teclado,4255.26,4,Barranquilla,Olga Martin Molins,2025-03-14,Cerrado,17021.04,851.05,Accesorios
+Regina Nogueira Arrieta,Mouse,1273.51,5,Medellín,Vilma Sanmiguel Planas,2025-01-28,Cerrado,6367.55,318.38,Accesorios
+María Del Carmen de Manrique,Tablet,1881.63,15,Pereira,Palmira Esteve,2025-05-27,Pendiente,28224.45,1411.22,Tecnología
+Reinaldo del Bauzà,Celular,1823.34,4,Bucaramanga,Priscila Cordero Ponce,2025-01-24,Cancelado,7293.36,364.67,Tecnología
+Tamara Páez Peralta,Impresora,3612.11,10,Bucaramanga,Eva María Herrero-Falcón,2024-12-16,Cerrado,36121.1,1806.06,Oficina
+Gabriel Torrent Vélez,Impresora,470.26,7,Barranquilla,Fabián Damián Yuste Vicente,2024-09-30,Cerrado,3291.82,164.59,Oficina
+Modesta Herrero Madrid,Audífonos,679.99,20,Bucaramanga,Fanny Martinez Cámara,2024-11-19,Cerrado,13599.8,679.99,Accesorios
+Cristóbal de Sáenz,Teclado,638.71,14,Cartagena,Amada Oriana Bayo Pou,2025-05-03,Cancelado,8941.94,447.1,Accesorios
+Victor Manuel Pepito Berenguer Navarro,Celular,3866.56,18,Cartagena,Valentina Cadenas Expósito,2025-03-16,Cancelado,69598.08,3479.9,Tecnología
+Pili Sáenz-Cabañas,Tablet,1461.66,13,Pereira,Tomasa Zapata Vidal,2025-08-18,Pendiente,19001.58,950.08,Tecnología
+Modesta de Romeu,Mouse,4475.21,7,Barranquilla,Evangelina Montalbán Pont,2025-05-17,Cancelado,31326.47,1566.32,Accesorios
+Che Salmerón Martinez,Laptop,1073.83,6,Cali,Teodora Marin,2025-03-18,Cancelado,6442.98,322.15,Tecnología
+Dorotea del Esparza,Impresora,1777.25,17,Bucaramanga,Perla Niño Morán,2025-04-14,Pendiente,30213.25,1510.66,Oficina
+Narcisa Cuéllar Boada,Laptop,1660.4,13,Medellín,Leoncio Peinado-Nuñez,2025-04-20,Cerrado,21585.2,1079.26,Tecnología
+Ámbar Torres,Monitor,1024.1,6,Medellín,Alexandra Cabezas Adadia,2024-11-18,Cancelado,6144.6,307.23,Tecnología
+Francisco Jose Saura-Burgos,Mouse,2780.37,15,Pereira,Yago Santana Frutos,2025-02-07,Cancelado,41705.55,2085.28,Accesorios
+Primitivo Cornejo-Reguera,Impresora,187.19,6,Bogotá,Vicente Cortés Alemany,2025-07-09,Cancelado,1123.14,56.16,Oficina
+Yolanda de Tenorio,Tablet,1488.69,7,Barranquilla,Lucía Galindo Cisneros,2025-02-02,Cerrado,10420.83,521.04,Tecnología
+Silvestre Celestino Carrillo Camino,Tablet,3923.28,1,Barranquilla,Javier de Barreda,2025-06-10,Cerrado,3923.28,196.16,Tecnología
+Jacinto Barco Beltrán,Mouse,2660.28,6,Cali,Máximo Galván Parejo,2025-02-10,Cerrado,15961.68,798.08,Accesorios
+Candela Riera-Rosa,Celular,3685.73,17,Cali,Gonzalo Piquer-Bru,2024-10-05,Pendiente,62657.41,3132.87,Tecnología
+Guadalupe Antón Aznar,Laptop,2600.81,9,Cali,Adela Segura Arnau,2025-06-20,Cerrado,23407.29,1170.36,Tecnología
+Toni Velasco Pedro,Impresora,3015.45,16,Medellín,Charo Valderrama,2024-12-28,Pendiente,48247.2,2412.36,Oficina
+Claudia Prat Vidal,Mouse,4208.57,16,Medellín,Ruy Domingo Pinto Alfaro,2025-03-01,Cerrado,67337.12,3366.86,Accesorios
+Adela Sol Escamilla Linares,Celular,2567.99,18,Manizales,Javiera María Cuadrado Araujo,2025-08-31,Pendiente,46223.82,2311.19,Tecnología
+Florinda Jiménez Ayuso,Audífonos,3823.49,17,Bogotá,Haydée Clotilde Amor Zapata,2024-09-24,Cancelado,64999.33,3249.97,Accesorios
+Clarisa Aller Ferrer,Celular,1789.43,16,Bogotá,Maite Manuelita Castejón Amo,2025-07-29,Pendiente,28630.88,1431.54,Tecnología
+Esmeralda Abril Lobo Rivera,Laptop,1649.99,12,Pereira,Rosa Aznar Rocamora,2025-04-28,Cancelado,19799.88,989.99,Tecnología
+Jaime del Niño,Impresora,3152.3,20,Cali,Benigno Geraldo Cano Madrigal,2024-10-09,Cerrado,63046.0,3152.3,Oficina
+Amor Larrañaga Garay,Impresora,730.05,17,Manizales,Germán Barrera Abellán,2024-10-24,Pendiente,12410.85,620.54,Oficina
+Julieta Sabater Barral,Teclado,2248.55,11,Bucaramanga,René Blanes Roig,2024-12-15,Cerrado,24734.05,1236.7,Accesorios
+Paola Vigil Coca,Monitor,1318.7,9,Cartagena,Germán Clavero Valbuena,2025-06-12,Pendiente,11868.3,593.41,Tecnología
+Julio César Vázquez,Impresora,4194.28,10,Bogotá,Flavio Vizcaíno Perera,2025-07-07,Cerrado,41942.8,2097.14,Oficina
+Sol Estrada,Mouse,1114.92,13,Cartagena,Quirino Ros Cuervo,2025-05-15,Pendiente,14493.96,724.7,Accesorios
+Reyes Niño Ferrero,Monitor,211.77,3,Cartagena,Hector del Bellido,2024-10-04,Cerrado,635.31,31.77,Tecnología
+Ignacia Iglesia-Malo,Audífonos,1744.3,4,Medellín,Adán Ródenas Sánchez,2025-01-03,Cancelado,6977.2,348.86,Accesorios
+Néstor Aramburu Parejo,Audífonos,384.1,5,Bucaramanga,Lupe Diaz Bermejo,2025-03-21,Cancelado,1920.5,96.03,Accesorios
+Maricruz Solera Belda,Teclado,667.99,9,Cali,Trinidad Font Bermejo,2025-04-06,Cancelado,6011.91,300.6,Accesorios
+Sandalio Sandoval Villalobos,Monitor,4647.12,15,Barranquilla,Aureliano Bilbao-Arévalo,2025-05-29,Pendiente,69706.8,3485.34,Tecnología
+Clara Farré,Mouse,1430.79,18,Bogotá,Cruz Jordá Calzada,2025-01-14,Cancelado,25754.22,1287.71,Accesorios
+Macarena Roldan-Gutiérrez,Audífonos,3320.2,7,Bogotá,Rico Santana Naranjo,2024-11-21,Cancelado,23241.4,1162.07,Accesorios
+Macarena Beltrán Viana,Monitor,2343.08,2,Barranquilla,Josué Domingo Manrique,2025-03-12,Pendiente,4686.16,234.31,Tecnología
+Emelina del Vizcaíno,Audífonos,4481.56,1,Bogotá,Olimpia Rubio,2025-05-21,Cerrado,4481.56,224.08,Accesorios
+Eladio Busquets Suarez,Teclado,1095.32,11,Bucaramanga,Valeria Barbero Mora,2025-07-25,Pendiente,12048.52,602.43,Accesorios
+Jafet Canales,Celular,1024.57,14,Medellín,Úrsula Sierra Lumbreras,2025-02-21,Pendiente,14343.98,717.2,Tecnología
+Noemí de Pablo,Monitor,587.11,19,Cartagena,Diana Juan Lopez,2024-11-30,Cancelado,11155.09,557.75,Tecnología
+Rómulo Abascal Ayllón,Tablet,2906.47,10,Bogotá,Amparo Quevedo Cal,2025-03-01,Pendiente,29064.7,1453.24,Tecnología
+Augusto Carbonell Aguado,Tablet,1727.49,2,Pereira,Tere Lladó Rosselló,2025-08-10,Pendiente,3454.98,172.75,Tecnología
+Anselma Benavent Prats,Laptop,676.07,6,Bogotá,Segismundo Basilio Borja Tejedor,2025-06-21,Pendiente,4056.42,202.82,Tecnología
+Evangelina Fernández Barco,Monitor,1233.38,7,Cali,Leonor Borja,2025-07-11,Cerrado,8633.66,431.68,Tecnología
+Amparo Ana Belén Solano Poza,Teclado,2755.81,19,Barranquilla,Constanza de Goñi,2024-09-25,Pendiente,52360.39,2618.02,Accesorios
+Gerardo Sastre Giralt,Impresora,3289.01,1,Medellín,Kike Cerdán-Casals,2025-06-14,Cancelado,3289.01,164.45,Oficina
+Silvestre Montserrat,Monitor,2699.04,11,Cali,Dulce Valcárcel Cárdenas,2025-09-03,Cerrado,29689.44,1484.47,Tecnología
+María José Octavia Tudela Mendez,Audífonos,2256.36,16,Cartagena,Manuelita Perea Jódar,2025-08-11,Cerrado,36101.76,1805.09,Accesorios
+Eustaquio Barrena Saavedra,Laptop,4378.73,9,Manizales,Bruno Cañellas Sanchez,2025-02-27,Pendiente,39408.57,1970.43,Tecnología
+Tomasa del Granados,Impresora,1068.4,3,Pereira,Adela Montesinos Quesada,2025-07-09,Cerrado,3205.2,160.26,Oficina
+Tadeo Cabezas Almagro,Mouse,1564.67,20,Bogotá,Francisca Gordillo Salinas,2025-02-21,Cancelado,31293.4,1564.67,Accesorios
+Lucía de Mulet,Monitor,2625.61,2,Bucaramanga,Martin del Azcona,2025-04-10,Cerrado,5251.22,262.56,Tecnología
+José Alcántara,Monitor,4260.24,18,Bucaramanga,Teófila Bauzà Costa,2025-03-27,Pendiente,76684.32,3834.22,Tecnología
+Pastor Ramis Blazquez,Monitor,4043.84,14,Bucaramanga,Alonso Mata Nogués,2025-02-03,Pendiente,56613.76,2830.69,Tecnología
+Concha Badía-Álvaro,Impresora,1846.92,18,Cali,Javiera Martínez Jurado,2025-09-01,Pendiente,33244.56,1662.23,Oficina
+Wálter Garzón-Lastra,Monitor,856.52,2,Bogotá,Adelaida Baeza Escudero,2025-03-05,Pendiente,1713.04,85.65,Tecnología
+Graciela de Beltran,Mouse,296.8,15,Medellín,Selena Viña,2025-07-02,Cancelado,4452.0,222.6,Accesorios
+Jordana Solís,Audífonos,3996.96,18,Cali,Mireia Goicoechea Pérez,2024-12-08,Cancelado,71945.28,3597.26,Accesorios
+Azahara de Prieto,Mouse,692.93,19,Cali,Ildefonso Julián Sevilla,2024-09-25,Pendiente,13165.67,658.28,Accesorios
+Maura Tur Peña,Tablet,4034.11,4,Cali,Mateo Cortés Parejo,2025-07-12,Pendiente,16136.44,806.82,Tecnología
+Dora Rubio Suárez,Tablet,4032.62,3,Pereira,Abilio Ayllón Figuerola,2025-03-19,Cancelado,12097.86,604.89,Tecnología
+Amaya Alcaraz,Audífonos,884.15,4,Pereira,Remedios Hurtado Coloma,2025-02-24,Cancelado,3536.6,176.83,Accesorios
+Gerónimo Caparrós Conesa,Tablet,3621.56,2,Bucaramanga,Calixta Bonet Cid,2024-11-11,Pendiente,7243.12,362.16,Tecnología
+Ascensión Calleja Gonzalez,Laptop,4576.84,1,Medellín,Martin Lamas Portero,2025-05-18,Cancelado,4576.84,228.84,Tecnología
+Lucía Espejo Romero,Teclado,1306.65,17,Cali,Pacífica Salcedo Villalba,2025-09-18,Pendiente,22213.05,1110.65,Accesorios
+Urbano Bonilla,Tablet,4987.08,15,Bogotá,Aureliano Escamilla,2025-03-06,Pendiente,74806.2,3740.31,Tecnología
+Galo Planas-Porcel,Impresora,3921.89,6,Bogotá,Concepción Castilla Canet,2025-07-23,Cancelado,23531.34,1176.57,Oficina
+Charo Borrás Ricart,Laptop,2712.39,17,Cartagena,Yago Casanova Posada,2025-08-01,Cancelado,46110.63,2305.53,Tecnología
+Bonifacio Luna Ibañez,Mouse,3521.89,11,Pereira,Gervasio Coronado Marcos,2025-01-09,Cancelado,38740.79,1937.04,Accesorios
+Pepita Madrid Baeza,Celular,3049.8,4,Bucaramanga,Eloy Espiridión Francisco Solana,2024-10-02,Cancelado,12199.2,609.96,Tecnología
+Primitivo Soriano,Mouse,4686.91,14,Bogotá,Clementina Clavero Figueroa,2025-03-29,Cerrado,65616.74,3280.84,Accesorios
+Valerio Falcó Molina,Celular,2263.35,11,Medellín,Faustino Azcona Rodriguez,2025-02-18,Pendiente,24896.85,1244.84,Tecnología
+Atilio Barrios Vilaplana,Laptop,1906.61,19,Manizales,Esperanza Enríquez Cuenca,2025-03-25,Cancelado,36225.59,1811.28,Tecnología
+Benigna Ávila Carbonell,Audífonos,932.68,9,Barranquilla,Lara Piquer,2024-11-18,Cancelado,8394.12,419.71,Accesorios
+Ale Efraín Mateu Céspedes,Audífonos,1983.09,13,Manizales,Octavio Peñas,2024-12-17,Pendiente,25780.17,1289.01,Accesorios
+Matilde Villaverde-Manzanares,Monitor,3268.03,7,Cali,Fidela Jenny Rovira Alberola,2024-09-28,Pendiente,22876.21,1143.81,Tecnología
+Abel Alegria Huertas,Tablet,1389.07,20,Cali,Edu Calixto Aparicio Carretero,2025-04-29,Pendiente,27781.4,1389.07,Tecnología
+Maite de Hidalgo,Celular,4876.33,8,Bogotá,Víctor Carreras,2025-09-11,Cerrado,39010.64,1950.53,Tecnología
+Nando Vélez Pujadas,Celular,1219.7,2,Pereira,Sarita Rey Piña,2024-10-08,Cerrado,2439.4,121.97,Tecnología
+Dionisio Tena Mínguez,Celular,4754.02,9,Pereira,Leticia Solera Luz,2025-07-11,Pendiente,42786.18,2139.31,Tecnología
+José Mari Mínguez Baños,Celular,1631.81,3,Pereira,Cristina Caballero,2025-07-20,Cerrado,4895.43,244.77,Tecnología
+Estefanía Arranz Villalonga,Monitor,2670.55,4,Barranquilla,Nazario Duran Huerta,2025-08-23,Cancelado,10682.2,534.11,Tecnología
+Virgilio Alemán Ayuso,Mouse,3755.82,3,Cartagena,Rocío Casas Espada,2025-05-17,Cancelado,11267.46,563.37,Accesorios
+Juan Manuel Arias,Audífonos,4420.08,13,Manizales,Manu Gallart Velázquez,2024-11-10,Pendiente,57461.04,2873.05,Accesorios
+Natalia Soledad Benavides Baquero,Laptop,1090.53,10,Barranquilla,Maura Garriga Dalmau,2025-01-21,Cancelado,10905.3,545.26,Tecnología
+Eusebio Mariscal Tejada,Audífonos,3973.99,8,Pereira,Úrsula Felisa Trillo Batalla,2025-08-28,Pendiente,31791.92,1589.6,Accesorios
+Georgina Mir,Mouse,988.9,11,Pereira,Amancio Gastón Crespo Barragán,2025-03-16,Cerrado,10877.9,543.89,Accesorios
+Ainara Perez Rivas,Teclado,2256.71,7,Barranquilla,Marisa del Segura,2025-04-21,Cerrado,15796.97,789.85,Accesorios
+Custodio Amaro Ayuso Gómez,Teclado,1096.98,10,Cali,Haydée del Cáceres,2024-10-01,Pendiente,10969.8,548.49,Accesorios
+Damián Madrigal,Impresora,783.26,4,Manizales,Tomasa Martorell Aramburu,2025-03-07,Pendiente,3133.04,156.65,Oficina
+Corona Cabrero Estevez,Laptop,1416.56,13,Bogotá,Gertrudis Villa,2025-04-15,Cancelado,18415.28,920.76,Tecnología
+Vinicio Uriarte Vilalta,Laptop,339.83,11,Cali,Isidora García Cadenas,2025-01-03,Pendiente,3738.13,186.91,Tecnología
+Lorena Fortuny Múñiz,Impresora,1352.77,20,Medellín,Martirio Lopez Boix,2025-07-08,Cerrado,27055.4,1352.77,Oficina
+Iris Pablo Benet,Impresora,3487.83,10,Bucaramanga,Yolanda Escrivá Real,2024-11-11,Cancelado,34878.3,1743.92,Oficina
+Sol Tur Bertrán,Monitor,3097.03,17,Medellín,Arsenio Pintor Meléndez,2025-05-17,Pendiente,52649.51,2632.48,Tecnología
+Agapito Doménech Morera,Celular,781.4,9,Cali,Wilfredo Carpio Lillo,2025-04-23,Cerrado,7032.6,351.63,Tecnología
+Julie Arroyo Sanmiguel,Impresora,3873.63,4,Manizales,Lourdes Estrada Romeu,2025-06-07,Pendiente,15494.52,774.73,Oficina
+Rufina Begoña Casas Rojas,Audífonos,3266.22,18,Bucaramanga,María José Ribes Esteve,2025-03-04,Cancelado,58791.96,2939.6,Accesorios
+Salomón Venceslás Gallardo Capdevila,Teclado,3815.07,9,Medellín,Flavio Azcona Arteaga,2025-03-10,Cancelado,34335.63,1716.78,Accesorios
+Jorge Ramis Marín,Audífonos,117.99,18,Bucaramanga,Edu Falcó,2025-06-25,Pendiente,2123.82,106.19,Accesorios
+Estefanía Pepita Perales Peralta,Laptop,4735.58,11,Bogotá,Pedro Batalla Pozuelo,2025-07-24,Pendiente,52091.38,2604.57,Tecnología
+Rosaura de Perez,Impresora,821.97,18,Bucaramanga,José Luis Sedano Quiroga,2025-03-28,Cerrado,14795.46,739.77,Oficina
+Amaya del Solís,Laptop,1921.96,19,Cartagena,Esperanza Carreño Avilés,2025-07-27,Cerrado,36517.24,1825.86,Tecnología
+Belen Reina Figueras Oliveras,Mouse,3783.63,12,Pereira,Lucía del Pinilla,2025-02-01,Cerrado,45403.56,2270.18,Accesorios
+África Bernat Alfonso,Monitor,1700.03,9,Manizales,Natanael Ruperto Rico Silva,2025-08-20,Cerrado,15300.27,765.01,Tecnología
+Débora Olmedo Tejera,Teclado,4445.86,4,Barranquilla,Bartolomé Jordán,2024-10-06,Cancelado,17783.44,889.17,Accesorios
+Fabián Andrade Julián,Audífonos,2067.12,6,Bucaramanga,Juan Antonio Soto Galvez,2025-03-14,Cancelado,12402.72,620.14,Accesorios
+Joaquina Gertrudis Benavent Raya,Mouse,1772.61,17,Manizales,Ani Mendez Alvarez,2025-03-15,Cancelado,30134.37,1506.72,Accesorios
+Vicente Gomis,Laptop,2728.8,2,Bogotá,Epifanio Cid Domínguez,2024-10-17,Pendiente,5457.6,272.88,Tecnología
+María Ángeles Redondo Berrocal,Monitor,2197.0,12,Cartagena,Carina Verdugo Páez,2025-03-05,Cancelado,26364.0,1318.2,Tecnología
+Rafaela del Gonzalez,Monitor,1886.57,20,Medellín,Adelina Sanz Rueda,2025-02-17,Cerrado,37731.4,1886.57,Tecnología
